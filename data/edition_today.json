@@ -1,6 +1,6 @@
 {
-  "id": "edition_2026_12_05",
-  "date": "2026-12-05",
+  "id": "edition_2026_12_06",
+  "date": "2026-12-06",
   "title": "Tech Daily",
   "hot_topic": "SYSTEMS & AI ACCELERATION",
   "hot_topic_description": "Major cloud providers and open-source consortia announce architectural shifts toward dedicated silicon and low-latency inference pipelines.",
@@ -15,7 +15,7 @@
       "Technical Implementation: Trey Nguyen Product Manager, Gemini API Daniel Kyme Product Manager, Google Cloud Share Listen to article [[duration]] minutes Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API.",
       "Deployment & Impact: This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs."
     ],
-    "published_at": "2026-12-05T10:03:56.681294+05:30",
+    "published_at": "2026-12-06T09:37:18.712441+05:30",
     "importance": 9,
     "sources": [
       {
@@ -36,7 +36,7 @@
         "Technical Implementation: Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion.",
         "Deployment & Impact: Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -48,6 +48,26 @@
     {
       "id": "story_live_3",
       "category": "AI & MACHINE LEARNING",
+      "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
+        "Deployment & Impact: Published by OpenAI News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "story_live_4",
+      "category": "AI & MACHINE LEARNING",
       "headline": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
@@ -56,32 +76,12 @@
         "Technical Implementation: Learn how to request a quote.",
         "Deployment & Impact: Published by OpenAI News with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "OpenAI News",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ]
-    },
-    {
-      "id": "story_live_4",
-      "category": "AI & MACHINE LEARNING",
-      "headline": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
-      "key_points": [
-        "Problem & Context: Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
-        "Deployment & Impact: Published by OpenAI News with documentation and production rollout details."
-      ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
-      "importance": 7,
-      "sources": [
-        {
-          "name": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         }
       ]
     },
@@ -96,7 +96,7 @@
         "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
         "Deployment & Impact: Published by Hugging Face Blog with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -116,7 +116,7 @@
         "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
         "Deployment & Impact: Published by Hugging Face Blog with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -136,7 +136,7 @@
         "Technical Implementation: A thoughtfully designed machine displays operational controls where users intuitively expect to find them.",
         "Deployment & Impact: Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -156,7 +156,7 @@
         "Technical Implementation: With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
         "Deployment & Impact: Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -176,7 +176,7 @@
         "Technical Implementation: Generative AI Learn how to build with generative AI.",
         "Deployment & Impact: Application development Insights and best practices for building apps."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -196,7 +196,7 @@
         "Technical Implementation: Generative AI Learn how to build with generative AI.",
         "Deployment & Impact: Application development Insights and best practices for building apps."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -216,7 +216,7 @@
         "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
         "Deployment & Impact: Published by Stack Overflow Blog with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -236,7 +236,7 @@
         "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
         "Deployment & Impact: Published by Stack Overflow Blog with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -256,7 +256,7 @@
         "Technical Implementation: Meanwhile, the pace of change across the software industry continues to accelerate, driven by shifting hardware, evolving security threats, and the rapid rise of AI-assisted development and agentic systems.",
         "Deployment & Impact: Increasingly, our investments serve a dual purpose : what helps human engineers write, understand, and maintain reliable Go code at scale also provides the guardrails and authoritative context that AI coding assistants and agents need to be effective."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -276,7 +276,7 @@
         "Technical Implementation: Go has included support for JSON in the standard library since well before Go 1.0.",
         "Deployment & Impact: We first wrote about support for JSON in Go more than 15 years ago! Over time, packages evolve with the needs of their users, and encoding/json is no exception."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -288,80 +288,80 @@
     {
       "id": "story_live_15",
       "category": "DEVELOPERS",
-      "headline": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "summary": "Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day.",
-      "why_it_matters": "The new law , which only applies to large companies—defined as those that take in at least $500 million in annual revenue—allows residents of the Golden State to bypass AI-only chatbots. This marks a notable development for engineering teams working in developers.",
+      "headline": "US official: China tested a new kind of space weapon nobody else has",
+      "summary": "The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military's rapid buildup in orbit. Samuel Paparo, commander of US Pacific Command, confirmed the unprecedented missile defense test in remarks at the Reagan National Defense Forum on Saturday.",
+      "why_it_matters": "\"I was surprised by the brazenness of China's employment of a weapon from space, the first ever, and the veil has been taken off,\" Paparo said. This marks a notable development for engineering teams working in developers.",
       "key_points": [
-        "Problem & Context: Ars Technica focuses on solving key constraints regarding california to chatbot-weary customers: starting in 2027, you can demand a human agent.",
-        "Technical Implementation: The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day.",
-        "Deployment & Impact: The new law , which only applies to large companies—defined as those that take in at least $500 million in annual revenue—allows residents of the Golden State to bypass AI-only chatbots."
+        "Problem & Context: The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military's rapid buildup in orbit.",
+        "Technical Implementation: Samuel Paparo, commander of US Pacific Command, confirmed the unprecedented missile defense test in remarks at the Reagan National Defense Forum on Saturday.",
+        "Deployment & Impact: \"I was surprised by the brazenness of China's employment of a weapon from space, the first ever, and the veil has been taken off,\" Paparo said."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
         }
       ]
     },
     {
       "id": "story_live_16",
       "category": "DEVELOPERS",
-      "headline": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "summary": "The Los Angeles Fire Department does not typically trash social media creators in public, but after this week's massive flooding, the LAFD made an exception for Jacob Hillhouse. Hillhouse is a Canadian influencer who suggests that followers \"r3tardmaxx your life.\" When rains overwhelmed Los Angeles this week, Hillhouse did what he does best—he put on a cap reading \"I AM RETARDED,\" jumped into a raft, and filmed himself shooting down the roiling LA River.",
-      "why_it_matters": "Spoiler alert: He fell out of, and then lost, the raft. This marks a notable development for engineering teams working in developers.",
+      "headline": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "summary": "TikTok’s algorithm is responding to teen boys’ body anxiety by inundating their feeds with looksmaxxing and self-harm content, according to researchers from the Center for Countering Digital Harm. Looksmaxxing, the online trend tied to young men’s extreme commitment to physical self-improvement, encourages men to undertake radical makeovers that include everything from injecting copper peptides and severe dieting to taking unregulated drugs.",
+      "why_it_matters": "But these recommendations often come with serious physical and mental health risks and little benefit. This marks a notable development for engineering teams working in developers.",
       "key_points": [
-        "Problem & Context: Ars Technica focuses on solving key constraints regarding canadian moron enrages la fire department, gets nabbed by ice after social media stunt.",
-        "Technical Implementation: Hillhouse is a Canadian influencer who suggests that followers \"r3tardmaxx your life.\" When rains overwhelmed Los Angeles this week, Hillhouse did what he does best—he put on a cap reading \"I AM RETARDED,\" jumped into a raft, and filmed himself shooting down the roiling LA River.",
-        "Deployment & Impact: Spoiler alert: He fell out of, and then lost, the raft."
+        "Problem & Context: Ars Technica focuses on solving key constraints regarding how tiktok turns teenage insecurity into an algorithmic rabbit hole.",
+        "Technical Implementation: Looksmaxxing, the online trend tied to young men’s extreme commitment to physical self-improvement, encourages men to undertake radical makeovers that include everything from injecting copper peptides and severe dieting to taking unregulated drugs.",
+        "Deployment & Impact: But these recommendations often come with serious physical and mental health risks and little benefit."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
         }
       ]
     },
     {
       "id": "story_live_17",
       "category": "DEVELOPERS",
-      "headline": "Post-Quantum GitHub SSH",
-      "summary": "Post-Quantum GitHub SSH announced by Lobste.rs.",
+      "headline": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "summary": "My second-hand 5G router came with a Tailscale backdoor named after me announced by Lobste.rs.",
       "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: Lobste.rs focuses on solving key constraints regarding post-quantum github ssh.",
+        "Problem & Context: Lobste.rs focuses on solving key constraints regarding my second-hand 5g router came with a tailscale backdoor named after me.",
         "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
         "Deployment & Impact: Published by Lobste.rs with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Lobste.rs",
-          "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
+          "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
         }
       ]
     },
     {
       "id": "story_live_18",
       "category": "DEVELOPERS",
-      "headline": "An OS with no threads - The Actor Model",
-      "summary": "An OS with no threads - The Actor Model announced by Lobste.rs.",
+      "headline": "Minisign 2 is here",
+      "summary": "Minisign 2 is here announced by Lobste.rs.",
       "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: Lobste.rs focuses on solving key constraints regarding an os with no threads - the actor model.",
+        "Problem & Context: Lobste.rs focuses on solving key constraints regarding minisign 2 is here.",
         "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
         "Deployment & Impact: Published by Lobste.rs with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Lobste.rs",
-          "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+          "url": "https://00f.net/2026/12/04/minisign2/"
         }
       ]
     },
@@ -369,14 +369,14 @@
       "id": "story_live_19",
       "category": "BIG TECH",
       "headline": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "summary": "Skip to content Search this site Open Source Open Source Meta Open Source Platforms Android iOS Web Infrastructure Systems Core Infra Data Infrastructure DevInfra Production Engineering Security & Privacy Research Publications Physical Infrastructure Connectivity Data Center Engineering Networking & Traffic Research Publications Video Engineering & AR/VR Video Engineering Virtual Reality Research Publications Artificial Intelligence ML Applications AI Research Research Publications Watch Videos POSTED ON DECEMBER 4, 2026 TO Data Infrastructure, ML Applications, Production Engineering Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling By Xiaoyu Chen, Ruichen Wang, Xiao Yang, Pan Chen, Matt Iannone, Min Yun Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations.",
+      "summary": "Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 4, 2026 TO DATA INFRASTRUCTURE, ML APPLICATIONS, PRODUCTION ENGINEERING Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling By Xiaoyu Chen, Ruichen Wang, Xiao Yang, Pan Chen, Matt Iannone, Min Yun Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations.",
       "why_it_matters": "By treating engagement history as an indexed set of documents, a small subset of relevant context can be selected to ensure ads recommendations take long-term preferences into account. This marks a notable development for engineering teams working in big tech.",
       "key_points": [
-        "Problem & Context: Skip to content Search this site Open Source Open Source Meta Open Source Platforms Android iOS Web Infrastructure Systems Core Infra Data Infrastructure DevInfra Production Engineering Security & Privacy Research Publications Physical Infrastructure Connectivity Data Center Engineering Networking & Traffic Research Publications Video Engineering & AR/VR Video Engineering Virtual Reality Research Publications Artificial Intelligence ML Applications AI Research Research Publications Watch Videos POSTED ON DECEMBER 4, 2026 TO Data Infrastructure, ML Applications, Production Engineering Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling By Xiaoyu Chen, Ruichen Wang, Xiao Yang, Pan Chen, Matt Iannone, Min Yun Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers.",
+        "Problem & Context: Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 4, 2026 TO DATA INFRASTRUCTURE, ML APPLICATIONS, PRODUCTION ENGINEERING Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling By Xiaoyu Chen, Ruichen Wang, Xiao Yang, Pan Chen, Matt Iannone, Min Yun Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers.",
         "Technical Implementation: This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations.",
         "Deployment & Impact: Meta Long Memory Search Modeling has enabled long history and delivered a 1% lift in click-through rate on Facebook Feed and Reels and 1.2% lift in conversion rate, while being 5-10x more efficient on compute than linear history scaling."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -396,7 +396,7 @@
         "Technical Implementation: We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data.",
         "Deployment & Impact: As is standard practice for measuring a cipher’s safety margin, we attacked deliberately weakened versions that run fewer rounds of scrambling."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -416,7 +416,7 @@
         "Technical Implementation: Using a single workflow, it cleans up compression artifacts, increases bit depth from 8-bit to 16-bit, expands dynamic range and color gamut, and upscales resolution to 4K.",
         "Deployment & Impact: We had the first working version of GlowNet in late 2024 and improved it iteratively based on artist feedback."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -436,7 +436,7 @@
         "Technical Implementation: For each request, it decides how to combine LLMs with our recommendation systems.",
         "Deployment & Impact: It builds on years of work understanding what members enjoy, and on our recent work applying LLMs to recommendations and generative experiences."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -448,80 +448,80 @@
     {
       "id": "story_live_23",
       "category": "BIG TECH",
-      "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch.",
-      "why_it_matters": "What's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns in when a … Read the full story at The Verge. This marks a notable development for engineering teams working in big tech.",
+      "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+      "why_it_matters": "And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event. This marks a notable development for engineering teams working in big tech.",
       "key_points": [
-        "Problem & Context: On January 6th, 2027, it's overhauling its Terms of Service to give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch.",
-        "Technical Implementation: What's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns in when a … Read the full story at The Verge.",
-        "Deployment & Impact: What's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that \"uses AI and machine learning to attempt to recognize patterns in when a … Read the full story at The Verge."
+        "Problem & Context: And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event.",
+        "Technical Implementation: Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+        "Deployment & Impact: And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "The Verge Tech",
-          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
         }
       ]
     },
     {
       "id": "story_live_24",
       "category": "BIG TECH",
-      "headline": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "summary": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix.",
-      "why_it_matters": "| Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. This marks a notable development for engineering teams working in big tech.",
+      "headline": "Yo, one of the most pointless apps ever, is back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted.",
+      "why_it_matters": "It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. This marks a notable development for engineering teams working in big tech.",
       "key_points": [
-        "Problem & Context: The Verge Tech focuses on solving key constraints regarding tsmc breaks ground on fifth arizona chipmaking plant.",
-        "Technical Implementation: Wei during the groundbreaking ceremony in Phoenix.",
-        "Deployment & Impact: | Photo by Alex Wong/Getty Images Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report."
+        "Problem & Context: It eventually added some actual features , but that wasn't enough to save it, and after two years it was forced to shut down.",
+        "Technical Implementation: At the time, Yo was often derided as dumb and annoying , but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint.",
+        "Deployment & Impact: It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "The Verge Tech",
-          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+          "url": "https://www.theverge.com/tech/1050940/yo-social-app-back"
         }
       ]
     },
     {
       "id": "story_live_25",
       "category": "BIG TECH",
-      "headline": "Intel’s Nova Lake processors will not require new CPU cooler",
-      "summary": "Intel’s Core Ultra Series 4 has been officially confirmed and will launch January at CES 2027. Based on the Nova Lake architecture, the upcoming lineup is set to introduce the new LGA 1954 socket.",
-      "why_it_matters": "This means that upgrading to the next generation will require investing in a new 900-series motherboard. This marks a notable development for engineering teams working in big tech.",
+      "headline": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+      "summary": "A Reddit user claims they lost a 4TB Samsung M.2 SSD after sending their Asus gaming laptop to Best Buy for warranty repairs. The customer says the retailer returned their 2025 Asus ROG Zephyrus G16 with its original 1TB SSD installed, but the 4TB drive in the laptop's secondary slot was nowhere to be found.",
+      "why_it_matters": "In their post, u/Zeddexs explains that they took the laptop to Best Buy on November 11 after experiencing random shutdowns and problems installing updates. This marks a notable development for engineering teams working in big tech.",
       "key_points": [
-        "Problem & Context: Thankfully, several manufacturers have confirmed that their existing LGA 1851-compatible cooling products will be supported.",
-        "Technical Implementation: Essentially, users can reuse their current cooling hardware without having to invest in a new CPU cooler.",
-        "Deployment & Impact: Go deeper with TH Premium: CPU (Image credit: Tom's Hardware) Intel VP Robert Hallock sets Nova Lake expectations, teases return to Raptor Lake for DDR4 platforms CPU scaling with DLSS Intel's one-two punch plan in desktop CPUs is taking shape Benchmarking AMD's BC-250, offering Steam Machine-like performance at half the price AMD splits Zen 7 into three EPYC families for 2028 and starts selling server CPUs by the agent Noctua was one of the first manufacturers to address LGA 1954 compatibility, as it confirmed support last year."
+        "Problem & Context: After trying to reset and reinstall Windows without success, they contacted Asus for support, which directed them to Best Buy for warranty service, since they purchased the laptop through the retailer.",
+        "Technical Implementation: The customer says the retailer returned their 2025 Asus ROG Zephyrus G16 with its original 1TB SSD installed, but the 4TB drive in the laptop's secondary slot was nowhere to be found.",
+        "Deployment & Impact: In their post, u/Zeddexs explains that they took the laptop to Best Buy on November 11 after experiencing random shutdowns and problems installing updates."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
+          "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware"
         }
       ]
     },
     {
       "id": "story_live_26",
       "category": "BIG TECH",
-      "headline": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-      "summary": "Databases containing stolen information are a lucrative business for bad actors, especially as they can be used for further cyberattacks and other crimes. Because of this, Japanese artist Sogen Handa shared on X [machine translated] that they built a website containing hundreds of millions of AI-generated entries designed to poison the well of stolen data being sold online.",
-      "why_it_matters": "Handa says that the WordPress website has a lot of vulnerabilities to make hackers think that they’ve stumbled upon a poorly protected personal information database. This marks a notable development for engineering teams working in big tech.",
+      "headline": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+      "summary": "Gaming chairs have come to include a wide range of features, price points, and use cases over the years. You need look no further than Tom Hardware’s Best Gaming Chair in 2026 guide to see the plethora of options available to fit every need on the market.",
+      "why_it_matters": "However, at the end of the day, many gamers are simply looking for a chair that offers durability, comfort, and longevity. This marks a notable development for engineering teams working in big tech.",
       "key_points": [
-        "Problem & Context: Databases containing stolen information are a lucrative business for bad actors, especially as they can be used for further cyberattacks and other crimes.",
-        "Technical Implementation: Because of this, Japanese artist Sogen Handa shared on X [machine translated] that they built a website containing hundreds of millions of AI-generated entries designed to poison the well of stolen data being sold online.",
-        "Deployment & Impact: Handa says that the WordPress website has a lot of vulnerabilities to make hackers think that they’ve stumbled upon a poorly protected personal information database."
+        "Problem & Context: Gaming chairs have come to include a wide range of features, price points, and use cases over the years.",
+        "Technical Implementation: Enter the Corsair TC80 Gaming Chair: a budget-friendly, comfort-first option that, while lacking in features compared to other gaming chairs on the market, provides a sturdy and relaxing sitting experience.",
+        "Deployment & Impact: While there are a couple of features that leave room for improvement, such as the neck pillow and armrest design, the Corsair TC80 Gaming Chair does provide excellent value for its price."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future"
+          "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review"
         }
       ]
     },
@@ -536,7 +536,7 @@
         "Technical Implementation: India, home to the world’s third-largest startup ecosystem, has become a major destination for venture capital and private equity firms looking for growth beyond the U.S.",
         "Deployment & Impact: Historically, global investment firms have routed investments into India through Mauritius and Singapore to take advantage of tax treaties that offered capital gains tax exemptions on certain investments."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -556,7 +556,7 @@
         "Technical Implementation: Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania’s startup scene produces bigger companies in need of room to grow.",
         "Deployment & Impact: The campus is within walking distance of Vinted’s headquarters and Cyber City, home to fellow unicorns Nord Security and Oxylabs."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -576,7 +576,7 @@
         "Technical Implementation: Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
         "Deployment & Impact: In a letter (PDF) sent last week to IDScan.net, Clear Secure, Intellicheck, ID.me and Persona Identities, a bipartisan group of legislators from both houses of Congress quizzed executives on their data security, sharing and retention practices."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -589,14 +589,14 @@
       "id": "story_live_30",
       "category": "CYBERSECURITY",
       "headline": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "summary": "Advertisement Skip to content HOMEABOUT THE AUTHOR ADVERTISING/SPEAKING CTO of ‘RansomwareHelp’ Indicted for Wire Fraud November 20, 2026 17 Comments The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed. A portion of the now-defunct website ransomwarehelp.com.",
+      "summary": "Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking CTO of ‘RansomwareHelp’ Indicted for Wire Fraud November 20, 2026 17 Comments The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed. A portion of the now-defunct website ransomwarehelp.com.",
       "why_it_matters": "The website RansomwareHelp urged victims “Do not pay the ransom!,” claiming its advanced cryptographic tools could restore 100 percent of data, servers, and systems to their original format, and that there was no need to give in to extortion demands. This marks a notable development for engineering teams working in cybersecurity.",
       "key_points": [
-        "Problem & Context: Advertisement Skip to content HOMEABOUT THE AUTHOR ADVERTISING/SPEAKING CTO of ‘RansomwareHelp’ Indicted for Wire Fraud November 20, 2026 17 Comments The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+        "Problem & Context: Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking CTO of ‘RansomwareHelp’ Indicted for Wire Fraud November 20, 2026 17 Comments The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
         "Technical Implementation: The website RansomwareHelp urged victims “Do not pay the ransom!,” claiming its advanced cryptographic tools could restore 100 percent of data, servers, and systems to their original format, and that there was no need to give in to extortion demands.",
         "Deployment & Impact: “Our cryptography experts use proprietary tools and algorithms to achieve 100% data recovery, all backed by a success rate of over 99%,” the website enthused, claiming the company had over 28 years of experience and a team of 80 experts in cryptography, cybersecurity, forensic analysis and reverse engineering."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -608,120 +608,120 @@
     {
       "id": "story_live_31",
       "category": "CYBERSECURITY",
-      "headline": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky.",
-      "why_it_matters": "The exact initial infection vector remains unknown. This marks a notable development for engineering teams working in cybersecurity.",
+      "headline": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today.",
+      "why_it_matters": "The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. This marks a notable development for engineering teams working in cybersecurity.",
       "key_points": [
-        "Problem & Context: Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.",
-        "Technical Implementation: The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky.",
-        "Deployment & Impact: The exact initial infection vector remains unknown."
+        "Problem & Context: The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.",
+        "Technical Implementation: government warning, the two companies said today.",
+        "Deployment & Impact: The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
         }
       ]
     },
     {
       "id": "story_live_32",
       "category": "CYBERSECURITY",
-      "headline": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors.",
-      "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
+      "headline": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.",
+      "why_it_matters": "The campaigns have been running since at least October. This marks a notable development for engineering teams working in cybersecurity.",
       "key_points": [
-        "Problem & Context: Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors.",
-        "Technical Implementation: Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors.",
-        "Deployment & Impact: Published by The Hacker News with documentation and production rollout details."
+        "Problem & Context: The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+        "Technical Implementation: Federal Bureau of Investigation (FBI) warned today.",
+        "Deployment & Impact: The campaigns have been running since at least October."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
         }
       ]
     },
     {
       "id": "story_live_33",
       "category": "CYBERSECURITY",
-      "headline": "G.SKILL website hacked to distribute malware in software downloads",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.",
+      "headline": "Mixpanel discloses new security breach impacting customers",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
       "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: BleepingComputer focuses on solving key constraints regarding g.skill website hacked to distribute malware in software downloads.",
+        "Problem & Context: Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
         "Technical Implementation: Integrates specialized engineering patterns released for Cybersecurity.",
         "Deployment & Impact: Published by BleepingComputer with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
         }
       ]
     },
     {
       "id": "story_live_34",
       "category": "CYBERSECURITY",
-      "headline": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.",
+      "headline": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.",
       "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.",
+        "Problem & Context: BleepingComputer focuses on solving key constraints regarding anthropic, openai confirm flaws in cryptography securing the internet.",
         "Technical Implementation: Integrates specialized engineering patterns released for Cybersecurity.",
         "Deployment & Impact: Published by BleepingComputer with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
         }
       ]
     },
     {
       "id": "story_live_35",
       "category": "CLOUD",
-      "headline": "Attackers batter open source medical record system a day after bugs disclosed",
-      "summary": "Jump to main content Search TOPICS Security All Security Cyber-crime Patches Research CSO Off-Prem All Off-Prem Edge and IoT Channel PaaS and IaaS SaaS On-Prem All On-Prem Systems Storage Networks HPC Personal Tech Cx0 Public Sector Software All Software AI and ML Applications Databases DevOps OS Platforms Virtualization Offbeat All Offbeat Columnists BOFH Legal Site News About Us Special Features All Special Features SC 26 Supercomputing Month 2026 Nvidia GTC Berlin 2026 Cybersecurity Month 2026 VMware Explore 2026 Cloud Infrastructure Month 2026 HPE: AI Explainers Agentic AI The Future of the Datacenter Nvidia GTC Computex 2026 AI Infrastructure Month 2026 The State of Storage 2026 RSA Conference Vendor Voice All Vendor Voice Modernizing Financial Services with FIS and AWS Barco Infinidat Everpure Rubrik Make it real with Capgemini and AWS Money Movement Hub ZTE Nutanix: Scale Kubernetes. AWS New Horizon Digicert Netscout Resources Intelligence Webinars & Events Newsletters Search Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic REG AD security Attackers batter open source medical record system a day after bugs disclosed If you use OpenEMR, update to the latest fixed version ASAP Jessica Lyons Jessica Lyons Cybersecurity Editor Published fri 4 Dec 2026 // 21:50 UTC Make us preferred on Google READ MORE This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week 9 days ago Microsoft's Patch Tuesday can't break stuff if it won't install 23 days ago Barracuda’s email security gateways bitten by make-me-root vulns 24 days ago Microsoft's Azure Linux gets 470-plus security fixes in one almighty patching session 25 days ago AI 'hacker' finds 4 severe bugs in popular industrial control software in under 4 hours October 27, 2026 OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells.",
-      "why_it_matters": "The attacks began just a day after the first vulnerabilities were disclosed. This marks a notable development for engineering teams working in cloud.",
+      "headline": "Excel world title changes hands with less than a minute on the clock",
+      "summary": "Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic OFFBEAT Excel world title changes hands with less than a minute on the clock China's Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports' championship belt Richard Speed MICROSOFT ECOSYSTEM REPORTER 8 Published Sat 05 Dec 2026 // 14:00 UTC Make us preferred on Google READ MORE In-flight entertainment chickens out halfway to Doha 14 hours ago MPs probe the price of Britain's AI infrastructure ambitions 17 hours ago Attackers batter open source medical record system a day after bugs disclosed 1 day ago Researchers try and pin down exactly how fickle AI is with its changing answers 1 day ago FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop 1 day ago There's a new Excel whiz in town. China's Zhang Yunyi was crowned 2026 Microsoft Excel World Champion at a Las Vegas event this week.",
+      "why_it_matters": "The three-day competition whittled down the hopefuls to 12, including last year's champion, Ireland's Diarmuid Early. This marks a notable development for engineering teams working in cloud.",
       "key_points": [
-        "Problem & Context: Jump to main content Search TOPICS Security All Security Cyber-crime Patches Research CSO Off-Prem All Off-Prem Edge and IoT Channel PaaS and IaaS SaaS On-Prem All On-Prem Systems Storage Networks HPC Personal Tech Cx0 Public Sector Software All Software AI and ML Applications Databases DevOps OS Platforms Virtualization Offbeat All Offbeat Columnists BOFH Legal Site News About Us Special Features All Special Features SC 26 Supercomputing Month 2026 Nvidia GTC Berlin 2026 Cybersecurity Month 2026 VMware Explore 2026 Cloud Infrastructure Month 2026 HPE: AI Explainers Agentic AI The Future of the Datacenter Nvidia GTC Computex 2026 AI Infrastructure Month 2026 The State of Storage 2026 RSA Conference Vendor Voice All Vendor Voice Modernizing Financial Services with FIS and AWS Barco Infinidat Everpure Rubrik Make it real with Capgemini and AWS Money Movement Hub ZTE Nutanix: Scale Kubernetes.",
-        "Technical Implementation: AWS New Horizon Digicert Netscout Resources Intelligence Webinars & Events Newsletters Search Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic REG AD security Attackers batter open source medical record system a day after bugs disclosed If you use OpenEMR, update to the latest fixed version ASAP Jessica Lyons Jessica Lyons Cybersecurity Editor Published fri 4 Dec 2026 // 21:50 UTC Make us preferred on Google READ MORE This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week 9 days ago Microsoft's Patch Tuesday can't break stuff if it won't install 23 days ago Barracuda’s email security gateways bitten by make-me-root vulns 24 days ago Microsoft's Azure Linux gets 470-plus security fixes in one almighty patching session 25 days ago AI 'hacker' finds 4 severe bugs in popular industrial control software in under 4 hours October 27, 2026 OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells.",
-        "Deployment & Impact: As such, the system collects a ton of very sensitive personal and protected health information along with patients’ financial and insurance data."
+        "Problem & Context: Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic OFFBEAT Excel world title changes hands with less than a minute on the clock China's Zhang Yunyi overtakes Andrew Ngai, claiming $20,000 plus spreadsheet esports' championship belt Richard Speed MICROSOFT ECOSYSTEM REPORTER 8 Published Sat 05 Dec 2026 // 14:00 UTC Make us preferred on Google READ MORE In-flight entertainment chickens out halfway to Doha 14 hours ago MPs probe the price of Britain's AI infrastructure ambitions 17 hours ago Attackers batter open source medical record system a day after bugs disclosed 1 day ago Researchers try and pin down exactly how fickle AI is with its changing answers 1 day ago FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop 1 day ago There's a new Excel whiz in town.",
+        "Technical Implementation: Zhang Yunyi wins the 2026 Microsoft Excel World Championship Datarails Early went out, er, early, knocked out in the second round.",
+        "Deployment & Impact: Zhang competed for Team Datarails, making it the second year in a row that a Datarails-backed player has lifted the prize."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+          "url": "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686"
         }
       ]
     },
     {
       "id": "story_live_36",
       "category": "CLOUD",
-      "headline": "Researchers try and pin down exactly how fickle AI is with its changing answers",
-      "summary": "Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic AI AND ML Researchers try and pin down exactly how fickle AI is with its changing answers Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility Thomas Claburn AI AND SOFTWARE REPORTER 0 Published Fri 04 Dec 2026 // 20:46 UTC Make us preferred on Google READ MORE Signal slams door on prying AI agents to protect privacy 14 days ago Stanford's century-long AI study admits it's already out of date 24 days ago Insight about how 'nature makes no leaps' promises better robot predictions 25 days ago Southern Water taps fiber network to sniff out leaky pipes September 23, 2026 Google DeepMind rises above the AI scrum with genome atlas September 9, 2026 Computing output is generally expected to be repeatable under identical conditions. Provide the same input repeatedly, and you should expect exactly the same output, though AI models can produce different results under certain circumstances.",
-      "why_it_matters": "Andrés Mac Allister, founder and CEO of The SEMQ Group, an AI infrastructure biz, argues that output reproducibility isn't just a desirable feature for corporate AI use - it's a necessity. This marks a notable development for engineering teams working in cloud.",
+      "headline": "In-flight entertainment chickens out halfway to Doha",
+      "summary": "Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic OFFBEAT In-flight entertainment chickens out halfway to Doha BORK!BORK!BORK! Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet Richard Speed MICROSOFT ECOSYSTEM REPORTER 16 Published Sat 05 Dec 2026 // 12:33 UTC Make us preferred on Google There are several forbidden words on aircraft. \"Crash\" is frowned upon, which can create problems for makers of in-flight entertainment systems.",
+      "why_it_matters": "We'd call it the c-bomb, but that also has unfortunate connotations. This marks a notable development for engineering teams working in cloud.",
       "key_points": [
-        "Problem & Context: Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic AI AND ML Researchers try and pin down exactly how fickle AI is with its changing answers Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility Thomas Claburn AI AND SOFTWARE REPORTER 0 Published Fri 04 Dec 2026 // 20:46 UTC Make us preferred on Google READ MORE Signal slams door on prying AI agents to protect privacy 14 days ago Stanford's century-long AI study admits it's already out of date 24 days ago Insight about how 'nature makes no leaps' promises better robot predictions 25 days ago Southern Water taps fiber network to sniff out leaky pipes September 23, 2026 Google DeepMind rises above the AI scrum with genome atlas September 9, 2026 Computing output is generally expected to be repeatable under identical conditions.",
-        "Technical Implementation: Provide the same input repeatedly, and you should expect exactly the same output, though AI models can produce different results under certain circumstances.",
-        "Deployment & Impact: Andrés Mac Allister, founder and CEO of The SEMQ Group, an AI infrastructure biz, argues that output reproducibility isn't just a desirable feature for corporate AI use - it's a necessity."
+        "Problem & Context: Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Post-quantum panic OFFBEAT In-flight entertainment chickens out halfway to Doha BORK!BORK!BORK! Seatback game has merely 'stopped,' which sounds much better than crashing at 38,000 feet Richard Speed MICROSOFT ECOSYSTEM REPORTER 16 Published Sat 05 Dec 2026 // 12:33 UTC Make us preferred on Google There are several forbidden words on aircraft.",
+        "Technical Implementation: \"Crash\" is frowned upon, which can create problems for makers of in-flight entertainment systems.",
+        "Deployment & Impact: The in-flight entertainment system is kept isolated from the aircraft's avionics (it would be less than ideal if someone jabbed a button to jump and induced a surprise altitude gain), but a game does not require the same software assurance as flight controls."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "The Register",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777"
+          "url": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332"
         }
       ]
     },
@@ -736,7 +736,7 @@
         "Technical Implementation: The ones that deliver results in production rely on the right data and on infrastructure that can keep up with them.",
         "Deployment & Impact: But most of the systems where that data lives were designed for people."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -756,7 +756,7 @@
         "Technical Implementation: New model, infrastructure, and governance capabilities help customers put agents to work at scale.",
         "Deployment & Impact: How much of a model’s intelligence customers can put to work depends increasingly on the technology we build around it."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -776,7 +776,7 @@
         "Technical Implementation: Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017.",
         "Deployment & Impact: Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -796,7 +796,7 @@
         "Technical Implementation: Coding agents turned this fragile chore into an immediate security risk.",
         "Deployment & Impact: Together, we are investing in an open standard for environment configuration and bringing Varlock’s first-principles approach to Cloudflare Secrets Store and the rest of Cloudflare's Developer Platform."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -808,6 +808,26 @@
     {
       "id": "story_live_41",
       "category": "CLOUD",
+      "headline": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "summary": "Across industries, customers are rethinking where and how they run AI as it becomes part of their most essential operations. From government agencies and regulated industries to manufacturers and energy providers, organizations need the flexibility to bring AI closer to their data and operations while meeting requirements for security, control, and resilience.",
+      "why_it_matters": "Customers need cloud and AI capabilities that can adapt to these requirements, including environments where connectivity is limited or unavailable, and critical operations must continue. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: From government agencies and regulated industries to manufacturers and energy providers, organizations need the flexibility to bring AI closer to their data and operations while meeting requirements for security, control, and resilience.",
+        "Technical Implementation: Customers need cloud and AI capabilities that can adapt to these requirements, including environments where connectivity is limited or unavailable, and critical operations must continue.",
+        "Deployment & Impact: Building on our recent advances in digital sovereignty, we introduced capabilities that customers can use to expand local AI, support their operational independence, and bring intelligence into industrial environments."
+      ],
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Microsoft Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_42",
+      "category": "CLOUD",
       "headline": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
       "summary": "This blog is co-authored by Arpan Shah, SVP of Oracle Databases and Muneer Mirza, VP of Multicloud at Oracle Cloud Infrastructure (OCI). Today at Microsoft Ignite, we’re bringing agentic AI into the flow of enterprise work.",
       "why_it_matters": "Our new integrations let AI agents reason across Oracle’s business-critical data—from finance and supply chain to HR and customer operations—and the work context Microsoft Work IQ understands across meetings, email, documents, and Teams. This marks a notable development for engineering teams working in cloud.",
@@ -816,32 +836,12 @@
         "Technical Implementation: Our new integrations let AI agents reason across Oracle’s business-critical data—from finance and supply chain to HR and customer operations—and the work context Microsoft Work IQ understands across meetings, email, documents, and Teams.",
         "Deployment & Impact: Built on Oracle AI Database@Azure , the integrations help businesses turn trusted enterprise data into insights and actions, with the choice, security, and performance mission-critical workloads demand."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Microsoft Azure Blog",
           "url": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/"
-        }
-      ]
-    },
-    {
-      "id": "story_live_42",
-      "category": "CLOUD",
-      "headline": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-      "summary": "The top announcements: AKS and Microsoft Foundry Azure Catalyst Windows Server 2028 As AI continues to reshape how every business builds, operates, and competes, it is rapidly emerging as the defining workload in the cloud. This new class of agents, more demanding, complex, and dynamic than anything before them, is rewriting the rules of cloud infrastructure.",
-      "why_it_matters": "Reasoning across multi-agent systems, drawing on rich context, acting in real time, and running continuously, they ask more of every layer of the platform beneath them. This marks a notable development for engineering teams working in cloud.",
-      "key_points": [
-        "Problem & Context: The top announcements: AKS and Microsoft Foundry Azure Catalyst Windows Server 2028 As AI continues to reshape how every business builds, operates, and competes, it is rapidly emerging as the defining workload in the cloud.",
-        "Technical Implementation: This new class of agents, more demanding, complex, and dynamic than anything before them, is rewriting the rules of cloud infrastructure.",
-        "Deployment & Impact: Reasoning across multi-agent systems, drawing on rich context, acting in real time, and running continuously, they ask more of every layer of the platform beneath them."
-      ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
-      "importance": 7,
-      "sources": [
-        {
-          "name": "Microsoft Azure Blog",
-          "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/"
         }
       ]
     },
@@ -856,7 +856,7 @@
         "Technical Implementation: But as we near the ceiling of what we can build, there’s still plenty of room below, at the fundamental physical limits of computing.",
         "Deployment & Impact: On the evening of December 29, 1959, at an American Physical Society meeting at Caltech, the physicist Richard Feynman gave a lecture called “There’s Plenty of Room at the Bottom,” on how we might manipulate and control things on an extremely small scale."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -869,14 +869,14 @@
       "id": "story_live_44",
       "category": "TECHNOLOGY RESEARCH",
       "headline": "Understanding the thermal ceiling in portable power",
-      "summary": "SKIP TO CONTENT Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 50% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 50% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue SPONSORED COMPUTING Understanding the thermal ceiling in portable power Wireless charging performance is limited less by power delivery than by the physics of heat, and solving it requires rethinking the hardware. By Shuo Yang archive page September 9, 2026 Provided byAnker Plug a phone into a modern charger and the first 10 minutes are impressive.",
-      "why_it_matters": "It’s the connected device protecting itself. This marks a notable development for engineering teams working in technology research.",
+      "summary": "Plug a phone into a modern charger and the first 10 minutes are impressive. It’s the connected device protecting itself.",
+      "why_it_matters": "As temperature rises during charging, a smartphone’s battery management system reduces the current it will accept, because heat accelerates the chemical degradation that permanently reduces battery capacity. This marks a notable development for engineering teams working in technology research.",
       "key_points": [
-        "Problem & Context: SKIP TO CONTENT Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 50% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 50% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue SPONSORED COMPUTING Understanding the thermal ceiling in portable power Wireless charging performance is limited less by power delivery than by the physics of heat, and solving it requires rethinking the hardware.",
-        "Technical Implementation: As temperature rises during charging, a smartphone's battery management system reduces the current it will accept, because heat accelerates the chemical degradation that permanently reduces battery capacity.",
-        "Deployment & Impact: For anyone building products in the portable power category, this creates an uncomfortable gap between specification and experience."
+        "Problem & Context: As temperature rises during charging, a smartphone’s battery management system reduces the current it will accept, because heat accelerates the chemical degradation that permanently reduces battery capacity.",
+        "Technical Implementation: For anyone building products in the portable power category, this creates an uncomfortable gap between specification and experience.",
+        "Deployment & Impact: Convenience and thermal performance are working against each other by design."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -887,56 +887,16 @@
     },
     {
       "id": "story_live_45",
-      "category": "TECHNOLOGY RESEARCH",
-      "headline": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "summary": "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work.",
-      "why_it_matters": "Shared libraries of formal mathematics now allow us to measure the compression and reuse of mathematical results, since every theorem is built from a common set of primitives through named definitions and lemmas, and dependency among the theorems is recorded precisely through their calls to one another. This marks a notable development for engineering teams working in technology research.",
-      "key_points": [
-        "Problem & Context: Comparing 192 main theorems written by OpenAI's AI agents with the main theorems of 51 human-led projects and all 156,127 theorems in Mathlib, we find that all groups of authors are less likely to build on a theorem with higher compression debt, and that, conditioning on theorem length, AI agents build on theorems with the same compression debt as human authors.",
-        "Technical Implementation: The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work.",
-        "Deployment & Impact: Shared libraries of formal mathematics now allow us to measure the compression and reuse of mathematical results, since every theorem is built from a common set of primitives through named definitions and lemmas, and dependency among the theorems is recorded precisely through their calls to one another."
-      ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
-      "importance": 7,
-      "sources": [
-        {
-          "name": "arXiv CS AI",
-          "url": "https://arxiv.org/abs/2612.04372"
-        }
-      ]
-    },
-    {
-      "id": "story_live_46",
-      "category": "TECHNOLOGY RESEARCH",
-      "headline": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "summary": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn.",
-      "why_it_matters": "We propose instead viewing alignment for general-purpose AI as an ongoing, resource-bounded, multi-stakeholder process of interaction, adaptation, and revision among humans and AI agents. This marks a notable development for engineering teams working in technology research.",
-      "key_points": [
-        "Problem & Context: arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it.",
-        "Technical Implementation: We argue that no alignment process can satisfy all desirable properties simultaneously under the assumptions of the models considered.",
-        "Deployment & Impact: Impossibility results from social choice and repeated-training models reveal fundamental incompatibilities, making explicit trade-offs unavoidable."
-      ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
-      "importance": 7,
-      "sources": [
-        {
-          "name": "arXiv CS AI",
-          "url": "https://arxiv.org/abs/2612.04420"
-        }
-      ]
-    },
-    {
-      "id": "story_live_47",
       "category": "TECHNOLOGY AROUND THE WORLD",
       "headline": "If Character.AI is sold, who protects the private chats of its global users?",
-      "summary": "Companion chatbot platform Character.AI intends to sell its app and business – including a vast trove of data about users – for $32 million in cash and other considerations in.",
-      "why_it_matters": "Significantly impacts technology around the world workflows, altering how developers deploy and maintain scalable software architectures.",
+      "summary": "Skip to content Reporting Global Tech Stories AfricaInnovationIf Character.AI is sold, who protects the private chats of its global users? Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Innovation If Character.AI is sold, who protects the private chats of its global users? Companion chatbot maker Character.AI will transfer the data and accounts of tens of millions of global users to a company backed by an investment firm. Rest of World/iStock Rest of World/iStock By Danai Nesta Kupemba 4 December 2026 • Harare, Zimbabwe Companion chatbot platform Character.AI, which has been downloaded over 50 million times in developing economies, is selling its business and data.",
+      "why_it_matters": "More than half of its downloads came from Asia, Africa and Latin America. This marks a notable development for engineering teams working in technology around the world.",
       "key_points": [
-        "Problem & Context: Companion chatbot platform Character.AI intends to sell its app and business – including a vast trove of data about users – for $32 million in cash and other considerations in.",
-        "Technical Implementation: Integrates specialized engineering patterns released for Technology Around The World.",
-        "Deployment & Impact: Published by Rest of World with documentation and production rollout details."
+        "Problem & Context: Skip to content Reporting Global Tech Stories AfricaInnovationIf Character.AI is sold, who protects the private chats of its global users? Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Innovation If Character.AI is sold, who protects the private chats of its global users? Companion chatbot maker Character.AI will transfer the data and accounts of tens of millions of global users to a company backed by an investment firm.",
+        "Technical Implementation: Rest of World/iStock Rest of World/iStock By Danai Nesta Kupemba 4 December 2026 • Harare, Zimbabwe Companion chatbot platform Character.AI, which has been downloaded over 50 million times in developing economies, is selling its business and data.",
+        "Deployment & Impact: Users have little say in whether their chats change hands, and get no share of the proceeds."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -946,7 +906,7 @@
       ]
     },
     {
-      "id": "story_live_48",
+      "id": "story_live_46",
       "category": "TECHNOLOGY AROUND THE WORLD",
       "headline": "The myth of the shutdown-proof satellite network",
       "summary": "Skip to content Reporting Global Tech Stories GlobalAccess & ConnectivityThe myth of the shutdown-proof satellite network Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Ideas The myth of the shutdown-proof satellite network Satellite internet use is growing, but it is not a safeguard against internet shutdowns because of state controls, regulatory chokepoints, and the whims of the operator. By Corinne Cath and Raquel Rennó Nunes Corinne Cath is director of global team at Article 19.",
@@ -956,7 +916,7 @@
         "Technical Implementation: By Corinne Cath and Raquel Rennó Nunes Corinne Cath is director of global team at Article 19.",
         "Deployment & Impact: Raquel Rennó Nunes is a researcher in digital infrastructure and governance at Article 19."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
@@ -966,122 +926,122 @@
       ]
     },
     {
-      "id": "story_live_49",
+      "id": "story_live_47",
       "category": "STARTUPS",
-      "headline": "My OpenAI Dot made a discovery without me asking",
-      "summary": "Trending discussion on Hacker News with score of 328 points and 138 developer comments.",
+      "headline": "Owls in Towels",
+      "summary": "Trending discussion on Hacker News with score of 283 points and 34 developer comments.",
       "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: Hacker News focuses on solving key constraints regarding my openai dot made a discovery without me asking.",
+        "Problem & Context: Hacker News focuses on solving key constraints regarding owls in towels.",
         "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
         "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "Hacker News",
-          "url": "https://echo.ls/dots-cwc/"
+          "url": "https://owlsintowels.org/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_48",
+      "category": "STARTUPS",
+      "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "Trending discussion on Hacker News with score of 972 points and 694 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding joint statement from anthropic and openai on recent advances in cryptography.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "story_live_49",
+      "category": "STARTUPS",
+      "headline": "The bitter lesson for agent memory",
+      "summary": "Trending discussion on Hacker News with score of 166 points and 52 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding the bitter lesson for agent memory.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
         }
       ]
     },
     {
       "id": "story_live_50",
-      "category": "STARTUPS",
-      "headline": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "summary": "Trending discussion on Hacker News with score of 119 points and 71 developer comments.",
-      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "category": "DEVELOPERS",
+      "headline": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.",
+      "summary": "I just spent the last 5 hours building a programming language.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: Hacker News focuses on solving key constraints regarding openai: smooth four-dimensional poincaré conjecture disproved [pdf].",
-        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
-        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+        "Problem & Context: I just spent the last 5 hours building a programming language.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+          "name": "DEV Community",
+          "url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8"
         }
       ]
     },
     {
       "id": "story_live_51",
-      "category": "STARTUPS",
-      "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Trending discussion on Hacker News with score of 818 points and 577 developer comments.",
-      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "category": "DEVELOPERS",
+      "headline": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "summary": "Yo Developers!! So, a few days ago, I was thinking about building something using AI.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: Hacker News focuses on solving key constraints regarding did ai rediscover a cryptographic attack nsa had known since 2015?.",
-        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
-        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+        "Problem & Context: Yo Developers!! So, a few days ago, I was thinking about building something using AI.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://an.dywa.ng/ecc.html"
+          "name": "DEV Community",
+          "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn"
         }
       ]
     },
     {
       "id": "story_live_52",
       "category": "DEVELOPERS",
-      "headline": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd.",
+      "headline": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
+      "summary": "Part 4 was about breadth: the project went from 101 monuments to 201, and the map reached every.",
       "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
       "key_points": [
-        "Problem & Context: DEV Community focuses on solving key constraints regarding her ai studio's year-end fundraiser is live, and we'd love your help!.",
-        "Technical Implementation: I left a comment saying I'd.",
-        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
-      ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
-      "importance": 7,
-      "sources": [
-        {
-          "name": "DEV Community",
-          "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
-        }
-      ]
-    },
-    {
-      "id": "story_live_53",
-      "category": "DEVELOPERS",
-      "headline": "What was your win this week?",
-      "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small.",
-      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
-      "key_points": [
-        "Problem & Context: DEV Community focuses on solving key constraints regarding what was your win this week?.",
+        "Problem & Context: DEV Community focuses on solving key constraints regarding monuments of india, part 5: 24 courts and colleges, an anatomy view and camera angles for every monument.",
         "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
         "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
       ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
+      "published_at": "2026-12-06T09:37:18.712441+05:30",
       "importance": 7,
       "sources": [
         {
           "name": "DEV Community",
-          "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
-        }
-      ]
-    },
-    {
-      "id": "story_live_54",
-      "category": "DEVELOPERS",
-      "headline": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "summary": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take.",
-      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
-      "key_points": [
-        "Problem & Context: DEV Community focuses on solving key constraints regarding congrats to november's mlh x dev writing challenge winner!.",
-        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
-        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
-      ],
-      "published_at": "2026-12-05T10:03:56.681294+05:30",
-      "importance": 7,
-      "sources": [
-        {
-          "name": "DEV Community",
-          "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
+          "url": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c"
         }
       ]
     }
