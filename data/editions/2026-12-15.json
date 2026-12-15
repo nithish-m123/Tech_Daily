@@ -1,0 +1,1089 @@
+{
+  "id": "edition_2026_12_15",
+  "date": "2026-12-15",
+  "title": "Tech Daily",
+  "hot_topic": "SYSTEMS & AI ACCELERATION",
+  "hot_topic_description": "Major cloud providers and open-source consortia announce architectural shifts toward dedicated silicon and low-latency inference pipelines.",
+  "biggest_story": {
+    "id": "story_live_1",
+    "category": "AI & MACHINE LEARNING",
+    "headline": "How scientists really use AI, according to new data",
+    "summary": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Technology AI How scientists really use AI, according to new data Dec 15, 2026 3 min read Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists. Mihai Codreanu Senior Research Economist, Chief Economist’s Office Juan Mateos-Garcia Impact Analyst, Google DeepMind Share Scientific discovery is one of the primary drivers of long-term economic growth.",
+    "why_it_matters": "While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these tools. This marks a notable development for engineering teams working in ai & machine learning.",
+    "key_points": [
+      "Problem & Context: Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Technology AI How scientists really use AI, according to new data Dec 15, 2026 3 min read Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists.",
+      "Technical Implementation: While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these tools.",
+      "Deployment & Impact: These new findings build on our earlier insights and represent our ongoing commitment to explore how scientists are using AI."
+    ],
+    "published_at": "2026-12-15T22:24:09.940896+05:30",
+    "importance": 9,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "story_live_2",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "3 things we learned from 60 million AI interactions",
+      "summary": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Technology AI 3 things we learned from 60 million AI interactions Dec 15, 2026 6 min read Our latest AI & Economy ATLAS report analyzes 60 million de-identified interactions to show how AI is reshaping tasks at work, helping families at home, and adapting to local economies. Zanna Iscenko AI & Economy Research Program Co-Lead, Chief Economist’s Office Anu Madgavkar AI & Economy Research Program Co-Lead, Technology & Society Share Read AI-generated summary How is AI actually showing up in the economy — and in people's everyday lives? New data from our report, “Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0,” shows that AI is diffusing steadily across the workforce and global economy, and particularly with young adults.",
+      "why_it_matters": "People use AI in ways that are tied to their local livelihoods, personal learning interests, and solving everyday roadblocks. This marks a notable development for engineering teams working in ai & machine learning.",
+      "key_points": [
+        "Problem & Context: Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Technology AI 3 things we learned from 60 million AI interactions Dec 15, 2026 6 min read Our latest AI & Economy ATLAS report analyzes 60 million de-identified interactions to show how AI is reshaping tasks at work, helping families at home, and adapting to local economies.",
+        "Technical Implementation: Zanna Iscenko AI & Economy Research Program Co-Lead, Chief Economist’s Office Anu Madgavkar AI & Economy Research Program Co-Lead, Technology & Society Share Read AI-generated summary How is AI actually showing up in the economy — and in people's everyday lives? New data from our report, “Useful, ubiquitous, uneven: Findings from Google’s AI & Economy ATLAS 2.0,” shows that AI is diffusing steadily across the workforce and global economy, and particularly with young adults.",
+        "Deployment & Impact: Expanding the scale and scope of our initial release in July, ATLAS 2.0 draws on 60 million de-identified interactions across the Gemini app, AI Mode in Search, and the Gemini API."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_3",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: OpenAI News focuses on solving key constraints regarding ai use is accelerating. so is the gap between companies.",
+        "Technical Implementation: See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "Deployment & Impact: Published by OpenAI News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ]
+    },
+    {
+      "id": "story_live_4",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: OpenAI News focuses on solving key constraints regarding openai and norad bring more holiday magic to “norad tracks santa”.",
+        "Technical Implementation: Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+        "Deployment & Impact: Published by OpenAI News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/norad-tracks-santa-2026"
+        }
+      ]
+    },
+    {
+      "id": "story_live_5",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hugging Face Blog focuses on solving key constraints regarding ash drives a real robot arm from an 8 gb jetson, with skills learned in simulation.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
+        "Deployment & Impact: Published by Hugging Face Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        }
+      ]
+    },
+    {
+      "id": "story_live_6",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "Building Robust and Domain-Adapted Tabular Foundation Models.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Building Robust and Domain-Adapted Tabular Foundation Models.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
+        "Deployment & Impact: Published by Hugging Face Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+        }
+      ]
+    },
+    {
+      "id": "story_live_7",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
+      "why_it_matters": "Each job has to be practiced on the robot’s own body. This marks a notable development for engineering teams working in ai & machine learning.",
+      "key_points": [
+        "Problem & Context: No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
+        "Technical Implementation: System 2 is slow and thoughtful, while System 1 is fast and reactive.",
+        "Deployment & Impact: System 2 helps us plan out where all the plates and cutlery need to go."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_8",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "We might be easier to clone than we think",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
+      "why_it_matters": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. This marks a notable development for engineering teams working in ai & machine learning.",
+      "key_points": [
+        "Problem & Context: The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they’re paid up to $3,000).",
+        "Technical Implementation: If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture.",
+        "Deployment & Impact: If a physician would never want to prescribe a pill version of a GLP1 but her clone says she would, for example, the clone’s drivel is little use to the drugmaker doing market research."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_9",
+      "category": "DEVELOPERS",
+      "headline": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "Skip to content /Blog Changelog Docs Customer stories Try GitHub Copilot appSee what's new Open menuClose menu Categories AI & ML AI & ML Developer skills Developer skills Engineering Engineering Enterprise software Enterprise software News & insights News & insights Open Source Open Source Security Security Changelog Docs Customer stories See what's newTry GitHub Copilot app BackAI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry. Generative AI Learn how to build with generative AI.",
+      "why_it_matters": "GitHub Copilot Change how you work with GitHub Copilot. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Skip to content /Blog Changelog Docs Customer stories Try GitHub Copilot appSee what's new Open menuClose menu Categories AI & ML AI & ML Developer skills Developer skills Engineering Engineering Enterprise software Enterprise software News & insights News & insights Open Source Open Source Security Security Changelog Docs Customer stories See what's newTry GitHub Copilot app BackAI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.",
+        "Technical Implementation: Generative AI Learn how to build with generative AI.",
+        "Deployment & Impact: Application development Insights and best practices for building apps."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_10",
+      "category": "DEVELOPERS",
+      "headline": "Update on the May 2026 GitHub security incident",
+      "summary": "Skip to content /Blog Changelog Docs Customer stories Try GitHub Copilot appSee what's new Open menuClose menu AI & ML AI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry. Generative AI Learn how to build with generative AI.",
+      "why_it_matters": "GitHub Copilot Change how you work with GitHub Copilot. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Skip to content /Blog Changelog Docs Customer stories Try GitHub Copilot appSee what's new Open menuClose menu AI & ML AI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.",
+        "Technical Implementation: Generative AI Learn how to build with generative AI.",
+        "Deployment & Impact: How AI code generation works Explore the capabilities and benefits of AI code generation and how it can improve your developer experience."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "GitHub Blog",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_11",
+      "category": "DEVELOPERS",
+      "headline": "Data is a civil liberties issue",
+      "summary": "Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and individual surveillance, and why protecting civil liberties in technology requires friction and human oversight.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Ryan is joined by Michael Kranz, director of engineering at the ACLU, for a deep dive on how we can protect our privacy and civil rights in the modern digital age, where the line is between system observability and individual surveillance, and why protecting civil liberties in technology requires friction and human oversight.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Stack Overflow Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Stack Overflow Blog",
+          "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_12",
+      "category": "DEVELOPERS",
+      "headline": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+      "summary": "With AI on offense, every org out there has to shore up their defense.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Stack Overflow Blog focuses on solving key constraints regarding the hunt for black october: q&a on security vulnerabilities with elyse gunn of nasuni.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Stack Overflow Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Stack Overflow Blog",
+          "url": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_13",
+      "category": "DEVELOPERS",
+      "headline": "Go Contributions in the LLM Era",
+      "summary": "The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly.",
+      "why_it_matters": "Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code.",
+        "Technical Implementation: Over the course of this year, these systems have continued to improve significantly.",
+        "Deployment & Impact: Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Go Blog",
+          "url": "https://go.dev/blog/llm-era"
+        }
+      ]
+    },
+    {
+      "id": "story_live_14",
+      "category": "DEVELOPERS",
+      "headline": "Go Turns 17",
+      "summary": "The Go Blog Go Turns 17 Austin Clements, for the Go team 10 November 2026 Today, November 10th, we celebrate the 17th anniversary of Go’s open source release ! Over the past year, we released Go 1.26 in February and Go 1.27 in August , alongside a steady stream of releases across our golang.org/x libraries and developer tools. Meanwhile, the pace of change across the software industry continues to accelerate, driven by shifting hardware, evolving security threats, and the rapid rise of AI-assisted development and agentic systems.",
+      "why_it_matters": "In a tumultuous time for the industry, Go aims to be a steady hand on the tiller. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: The Go Blog Go Turns 17 Austin Clements, for the Go team 10 November 2026 Today, November 10th, we celebrate the 17th anniversary of Go’s open source release ! Over the past year, we released Go 1.26 in February and Go 1.27 in August , alongside a steady stream of releases across our golang.org/x libraries and developer tools.",
+        "Technical Implementation: Meanwhile, the pace of change across the software industry continues to accelerate, driven by shifting hardware, evolving security threats, and the rapid rise of AI-assisted development and agentic systems.",
+        "Deployment & Impact: Increasingly, our investments serve a dual purpose : what helps human engineers write, understand, and maintain reliable Go code at scale also provides the guardrails and authoritative context that AI coding assistants and agents need to be effective."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Go Blog",
+          "url": "https://go.dev/blog/17years"
+        }
+      ]
+    },
+    {
+      "id": "story_live_15",
+      "category": "DEVELOPERS",
+      "headline": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "summary": "The pace of Earth’s warming has increased in recent years, and there’s no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+      "why_it_matters": "The Arctic, along with its ice, snow, and permafrost, is warming about three times the global average. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Ars Technica focuses on solving key constraints regarding arctic saw record greening, worsening ocean acidification in 2026.",
+        "Technical Implementation: People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+        "Deployment & Impact: The Arctic, along with its ice, snow, and permafrost, is warming about three times the global average."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_16",
+      "category": "DEVELOPERS",
+      "headline": "The satellite launch market is broken—how might we fix it?",
+      "summary": "Launch capacity was once thought to be a solved problem, but the United States now faces a growing launch crisis. The causes are many, but chief among them is this: SpaceX has essentially stopped selling commercial Falcon 9 launches for missions after 2028, and it has not widely offered rides on its Starship vehicle.",
+      "why_it_matters": "When speaking to satellite operators today, one of their greatest concerns is reaching space. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Ars Technica focuses on solving key constraints regarding the satellite launch market is broken—how might we fix it?.",
+        "Technical Implementation: The causes are many, but chief among them is this: SpaceX has essentially stopped selling commercial Falcon 9 launches for missions after 2028, and it has not widely offered rides on its Starship vehicle.",
+        "Deployment & Impact: When speaking to satellite operators today, one of their greatest concerns is reaching space."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_17",
+      "category": "DEVELOPERS",
+      "headline": "Go Contributions in the LLM Era",
+      "summary": "Go Contributions in the LLM Era announced by Lobste.rs.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Lobste.rs focuses on solving key constraints regarding go contributions in the llm era.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Lobste.rs with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Lobste.rs",
+          "url": "https://go.dev/blog/llm-era"
+        }
+      ]
+    },
+    {
+      "id": "story_live_18",
+      "category": "DEVELOPERS",
+      "headline": "The Apparent End Of The Road For Oracle VirtualBox",
+      "summary": "The Apparent End Of The Road For Oracle VirtualBox announced by Lobste.rs.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Lobste.rs focuses on solving key constraints regarding the apparent end of the road for oracle virtualbox.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Lobste.rs with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Lobste.rs",
+          "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End"
+        }
+      ]
+    },
+    {
+      "id": "story_live_19",
+      "category": "BIG TECH",
+      "headline": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "summary": "Skip to content Search this site Open Source Open Source Meta Open Source Platforms Android iOS Web Infrastructure Systems Core Infra Data Infrastructure DevInfra Production Engineering Security & Privacy Research Publications Physical Infrastructure Connectivity Data Center Engineering Networking & Traffic Research Publications Video Engineering & AR/VR Video Engineering Virtual Reality Research Publications Artificial Intelligence ML Applications AI Research Research Publications Watch Videos POSTED ON DECEMBER 14, 2026 TO Security & Privacy, AI Research, ML Applications Exploring AI-Assisted Privacy Vulnerability Discovery By Collin Greene, Zach Miller Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+      "why_it_matters": "By bringing the AI-assisted techniques proven in security vulnerability discovery to privacy, and pairing them with the judgment of engineers and subject matter experts, we can identify potential privacy risks even earlier in our product development lifecycle. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: Skip to content Search this site Open Source Open Source Meta Open Source Platforms Android iOS Web Infrastructure Systems Core Infra Data Infrastructure DevInfra Production Engineering Security & Privacy Research Publications Physical Infrastructure Connectivity Data Center Engineering Networking & Traffic Research Publications Video Engineering & AR/VR Video Engineering Virtual Reality Research Publications Artificial Intelligence ML Applications AI Research Research Publications Watch Videos POSTED ON DECEMBER 14, 2026 TO Security & Privacy, AI Research, ML Applications Exploring AI-Assisted Privacy Vulnerability Discovery By Collin Greene, Zach Miller Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against.",
+        "Technical Implementation: We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+        "Deployment & Impact: By bringing the AI-assisted techniques proven in security vulnerability discovery to privacy, and pairing them with the judgment of engineers and subject matter experts, we can identify potential privacy risks even earlier in our product development lifecycle."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Meta Engineering",
+          "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_20",
+      "category": "BIG TECH",
+      "headline": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "summary": "Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 14, 2026 TO DATA INFRASTRUCTURE From Batch to Streaming: Reusing a Migration Methodology at Meta Scale By Zihao Tao, Morteza Hamzi, Weijia Deng, Brock M, Henry Hu, Jack Hsueh We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still.",
+      "why_it_matters": "In our previous post, we shared how we migrated Meta’s data ingestion system to a new architecture without disrupting the teams that rely on it. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 14, 2026 TO DATA INFRASTRUCTURE From Batch to Streaming: Reusing a Migration Methodology at Meta Scale By Zihao Tao, Morteza Hamzi, Weijia Deng, Brock M, Henry Hu, Jack Hsueh We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines.",
+        "Technical Implementation: This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still.",
+        "Deployment & Impact: In our previous post, we shared how we migrated Meta’s data ingestion system to a new architecture without disrupting the teams that rely on it."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Meta Engineering",
+          "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_21",
+      "category": "BIG TECH",
+      "headline": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+      "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple.",
+      "why_it_matters": "As models became more compute-heavy, we started to hit limits: the runtimes we needed lacked a Java implementation, models competed for the same thread pools and memory, and the only way to scale inference was to scale the entire serving application. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call.",
+        "Technical Implementation: The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple.",
+        "Deployment & Impact: As models became more compute-heavy, we started to hit limits: the runtimes we needed lacked a Java implementation, models competed for the same thread pools and memory, and the only way to scale inference was to scale the entire serving application."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Netflix Tech Blog",
+          "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+        }
+      ]
+    },
+    {
+      "id": "story_live_22",
+      "category": "BIG TECH",
+      "headline": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion.",
+      "why_it_matters": "Measuring ad effectiveness is a long-standing challenge in the industry: state-of-the-art non-experimental methods are unreliable , and geo-based methods are slow to measure. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion.",
+        "Technical Implementation: Our advertisers need quick, precise, fine-grained insights into their campaigns’ performance.",
+        "Deployment & Impact: We will demonstrate how this method works, how we use it to build real-world measurement products, and how scaling this system benefits our advertising partners."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Netflix Tech Blog",
+          "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4"
+        }
+      ]
+    },
+    {
+      "id": "story_live_23",
+      "category": "BIG TECH",
+      "headline": "The Dia browser is going all in on the split screen",
+      "summary": "Dia still wants you to use AI — it’s just a little quieter about it. | Screenshot: David Pierce / The Verge The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years.",
+      "why_it_matters": "You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: | Screenshot: David Pierce / The Verge The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years.",
+        "Technical Implementation: After getting a little lost in the all-AI-everything sauce (and being acquired by Atlassian ), The Browser Company is now back to just trying to build a really great web browser.",
+        "Deployment & Impact: There's still plenty of AI in the new version of Dia that's la … Read the full story at The Verge."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Verge Tech",
+          "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai"
+        }
+      ]
+    },
+    {
+      "id": "story_live_24",
+      "category": "BIG TECH",
+      "headline": "Tesla gets the green light for FSD rollout in Europe",
+      "summary": "More European Tesla owners could soon make full use of their vehicle’s Self-Driving features. | Photo by Matteo Della Torre/NurPhoto via Getty Images Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc.",
+      "why_it_matters": "After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" and that rollout will begin once formal approval is published by the European Commission. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: More European Tesla owners could soon make full use of their vehicle’s Self-Driving features.",
+        "Technical Implementation: | Photo by Matteo Della Torre/NurPhoto via Getty Images Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc.",
+        "Deployment & Impact: More widely known as Full Self-Driving (FSD) Supervised mode, Tesla renamed the system to Assisted Driving on its European websites in October in response to regulatory concerns that the original name may mislead users into believing the feature provides a ful … Read the full story at The Verge."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Verge Tech",
+          "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
+        }
+      ]
+    },
+    {
+      "id": "story_live_25",
+      "category": "BIG TECH",
+      "headline": "Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen",
+      "summary": "Earlier this year, we took a look at the Baseus Spacemate RD1 Pro , which is a 180-watt GaN USB-C dock with a built-in Qi2.2 charger. Today, we have hands-on its lower-spec'd brother, the Spacemate RD1 Plus.",
+      "why_it_matters": "It lacks the wireless phone charger and features a 140-watt GaN power supply, but it still packs in a wealth of ports to handle your gaggle of accessories. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: It lacks the wireless phone charger and features a 140-watt GaN power supply, but it still packs in a wealth of ports to handle your gaggle of accessories.",
+        "Technical Implementation: Design of the Baseus Spacemate RD1 Plus The Spacemate RD1 Plus features a matte dark grey exterior and a glossy panel at the front that hides a 1.5-inch display for monitoring power output.",
+        "Deployment & Impact: It lacks the wireless phone charger and features a 140-watt GaN power supply, but it still packs in a wealth of ports to handle your gaggle of accessories."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review"
+        }
+      ]
+    },
+    {
+      "id": "story_live_26",
+      "category": "BIG TECH",
+      "headline": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
+      "summary": "A report from Fox News has put a spotlight on the use of Bambu Lab 3D printers inside “important research institutions” as the deadline looms for a Pentagon ban on Chinese-made tech. 18, 2026, the Department of Defense will face a blanket restriction on the purchase and use of Chinese “domiciled” technology, including additive manufacturing machines like 3D printers.",
+      "why_it_matters": "Section 849 of the FY2026 National Defense Authorization Act now treats additive manufacturing as critical defense infrastructure. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: The Fox News report states that researchers at Los Alamos National Laboratory (a nuclear weapons lab) used a Bambu Lab X1E, an X1 variant designed for professional environments that require more network security.",
+        "Technical Implementation: The X1E adds a physical kill switch for both Wi-Fi and Ethernet, has wired Ethernet plus WPA2-Enterprise Wi-Fi authentication, and has a fully local LAN-only mode that doesn’t require Bambu Lab’s cloud network.",
+        "Deployment & Impact: based Stratasys and 3D Systems, or break out the toolbox and go build a Voron."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september"
+        }
+      ]
+    },
+    {
+      "id": "story_live_27",
+      "category": "STARTUPS",
+      "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "Skip to content TechCrunch Desktop Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture More from TechCrunch Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us IMAGE CREDITS: FREEBUFF STARTUPS Freebuff raises $15M as it bets ads can pay for free AI tools Sarah Perez 6:00 AM PST · December 15, 2026 Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for API access, making it a popular choice among student developers and others who are trying to manage their AI expenses.",
+      "why_it_matters": "To make the system work, the company uses open-source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March. This marks a notable development for engineering teams working in startups.",
+      "key_points": [
+        "Problem & Context: Skip to content TechCrunch Desktop Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture More from TechCrunch Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us IMAGE CREDITS: FREEBUFF STARTUPS Freebuff raises $15M as it bets ads can pay for free AI tools Sarah Perez 6:00 AM PST · December 15, 2026 Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools.",
+        "Technical Implementation: Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for API access, making it a popular choice among student developers and others who are trying to manage their AI expenses.",
+        "Deployment & Impact: To make the system work, the company uses open-source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "TechCrunch Startups",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_28",
+      "category": "STARTUPS",
+      "headline": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by TechCrunch Startups with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "TechCrunch Startups",
+          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_29",
+      "category": "CYBERSECURITY",
+      "headline": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "summary": "Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model December 11, 2026 7 Comments Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K.",
+      "why_it_matters": "sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned. This marks a notable development for engineering teams working in cybersecurity.",
+      "key_points": [
+        "Problem & Context: Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model December 11, 2026 7 Comments Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.",
+        "Technical Implementation: sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.",
+        "Deployment & Impact: sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_30",
+      "category": "CYBERSECURITY",
+      "headline": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "summary": "Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day December 8, 2026 13 Comments Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "why_it_matters": "Shutterstock.com: @awstoys. This marks a notable development for engineering teams working in cybersecurity.",
+      "key_points": [
+        "Problem & Context: Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day December 8, 2026 13 Comments Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.",
+        "Technical Implementation: The closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, including 105 Microsoft rated “critical,” meaning attackers can exploit them to seize remote control over a vulnerable system with little or no help from users.",
+        "Deployment & Impact: Microsoft disclosed on Sunday, December 6 that attackers are exploiting a cross-site scripting bug in Outlook Web Access (CVE-2026-145693)."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_31",
+      "category": "CYBERSECURITY",
+      "headline": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or.",
+      "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.",
+        "Technical Implementation: The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or.",
+        "Deployment & Impact: Published by The Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+        }
+      ]
+    },
+    {
+      "id": "story_live_32",
+      "category": "CYBERSECURITY",
+      "headline": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings.",
+      "why_it_matters": "For SOC teams, both shifts make it more important to establish what happened after the first alert. This marks a notable development for engineering teams working in cybersecurity.",
+      "key_points": [
+        "Problem & Context: By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data.",
+        "Technical Implementation: Loaders also overtook infostealers in the broader 2026 rankings.",
+        "Deployment & Impact: For SOC teams, both shifts make it more important to establish what happened after the first alert."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+        }
+      ]
+    },
+    {
+      "id": "story_live_33",
+      "category": "CYBERSECURITY",
+      "headline": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
+      "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: BleepingComputer focuses on solving key constraints regarding phishing kit hijacks 2,800 microsoft 365 accounts in automated attacks.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Cybersecurity.",
+        "Deployment & Impact: Published by BleepingComputer with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_34",
+      "category": "CYBERSECURITY",
+      "headline": "Trend Micro discloses data breach after NemesIIS attacks",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.",
+      "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Cybersecurity.",
+        "Deployment & Impact: Published by BleepingComputer with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_35",
+      "category": "CLOUD",
+      "headline": "Windows 11 throws a TPM tantrum after November update",
+      "summary": "Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Podcasts OS PLATFORMS Windows 11 throws a TPM tantrum after November update Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes Richard Speed MICROSOFT ECOSYSTEM REPORTER 0 Published Tue 15 Dec 2026 // 16:28 UTC Make us preferred on Google READ MORE AI agents: be prepared to fail 28 minutes ago Apple delays Watch features that overheard more than wearers bargained for 42 minutes ago Data-grabbing grinches target Sainsbury's Christmas food orders 1 hour ago Backblaze says AI hard disk shortage limits its choice of drives 2 hours ago Brit competition cops order Meta to let rival AI agents back into WhatsApp 2 hours ago Microsoft is investigating high CPU usage, slow sign-ins, and freezes on some Windows 11 devices without a Trusted Platform Module (TPM) or using certain third-party virtual TPM configurations following November's security update. The Windows Service Host process, svchost.exe, which hosts background services, might show high CPU usage in Task Manager, and there's a chance Event Viewer will report repeated KeyPreGenTask failures with error codes 0x80090010 or 0x80090030.",
+      "why_it_matters": "Microsoft says the issue can also affect virtual desktop infrastructure (VDI) environments. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Podcasts OS PLATFORMS Windows 11 throws a TPM tantrum after November update Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes Richard Speed MICROSOFT ECOSYSTEM REPORTER 0 Published Tue 15 Dec 2026 // 16:28 UTC Make us preferred on Google READ MORE AI agents: be prepared to fail 28 minutes ago Apple delays Watch features that overheard more than wearers bargained for 42 minutes ago Data-grabbing grinches target Sainsbury's Christmas food orders 1 hour ago Backblaze says AI hard disk shortage limits its choice of drives 2 hours ago Brit competition cops order Meta to let rival AI agents back into WhatsApp 2 hours ago Microsoft is investigating high CPU usage, slow sign-ins, and freezes on some Windows 11 devices without a Trusted Platform Module (TPM) or using certain third-party virtual TPM configurations following November's security update.",
+        "Technical Implementation: The Windows Service Host process, svchost.exe, which hosts background services, might show high CPU usage in Task Manager, and there's a chance Event Viewer will report repeated KeyPreGenTask failures with error codes 0x80090010 or 0x80090030.",
+        "Deployment & Impact: In 2024, Microsoft doubled down on TPM 2.0, calling it \"a necessity for a secure and future-proof Windows 11\" and a \"key requirement.\" Some older PCs lack TPM 2.0 support, while others simply need an existing firmware TPM enabled."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678"
+        }
+      ]
+    },
+    {
+      "id": "story_live_36",
+      "category": "CLOUD",
+      "headline": "AI agents: be prepared to fail",
+      "summary": "Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Podcasts AI AND ML AI agents: be prepared to fail SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan Stewart Baines Published Tue 15 Dec 2026 // 16:00 UTC Make us preferred on Google Imagine a car insurer using an AI agent to process simple claims like windscreen damage. After a seamless start, staff discover that too many claims are being approved that should have been flagged for further investigation.",
+      "why_it_matters": "The insurer has to suspend the automated claims processing and switch to manual handling while different teams investigate whether compromised credentials, a faulty update or incorrect reference documents caused the problem. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: Jump to main content Sign in AI Security Software Microsoft DevOps Open Source BOFH Who, Me? On Call Podcasts AI AND ML AI agents: be prepared to fail SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan Stewart Baines Published Tue 15 Dec 2026 // 16:00 UTC Make us preferred on Google Imagine a car insurer using an AI agent to process simple claims like windscreen damage.",
+        "Technical Implementation: And they can’t simply restore a database to fix incorrect permissions or reverse payments.",
+        "Deployment & Impact: Security, developers and data specialists must establish what changed, while the claims team identifies incorrect decisions and traces payments."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802"
+        }
+      ]
+    },
+    {
+      "id": "story_live_37",
+      "category": "CLOUD",
+      "headline": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "summary": "Today, AWS Ops Agent for FinOps is now available as AWS Ops Agent for FinOps , part of the AWS Ops Agent family. AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions, recommends cost optimizations, and runs recurring cost reports for FinOps and finance teams.",
+      "why_it_matters": "Since the preview launch in June, users have created more than 15,000 agent spaces and run hundreds of thousands of automated tasks to help their teams scale. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: Since the preview launch in June, users have created more than 15,000 agent spaces and run hundreds of thousands of automated tasks to help their teams scale.",
+        "Technical Implementation: With this update, you can set up one agent for your whole organization in AWS Organizations, ask questions in natural language about your resource-level cost and usage data in AWS Billing and Cost Management Data Hub, and connect the agent to AWS Ops Agent so engineers can check costs without switching tools.",
+        "Deployment & Impact: The agent gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "AWS News Blog",
+          "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_38",
+      "category": "CLOUD",
+      "headline": "AWS helps agents do more with your data",
+      "summary": "New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works. The ones that deliver results in production rely on the right data and on infrastructure that can keep up with them.",
+      "why_it_matters": "But most of the systems where that data lives were designed for people. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works.",
+        "Technical Implementation: The ones that deliver results in production rely on the right data and on infrastructure that can keep up with them.",
+        "Deployment & Impact: But most of the systems where that data lives were designed for people."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "AWS News Blog",
+          "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_39",
+      "category": "CLOUD",
+      "headline": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "summary": "Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities.",
+      "why_it_matters": "The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: Both the Internet and the practice of cybersecurity are undergoing a massive shift.",
+        "Technical Implementation: AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities.",
+        "Deployment & Impact: Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_40",
+      "category": "CLOUD",
+      "headline": "Programmable Flow Protection is now generally available",
+      "summary": "Generic DDoS protection works well for protocols it understands. Think about HTTP traffic: DDoS protection can access the full context of the application, such as headers and body, and fingerprint a surge in spurious traffic and block it.",
+      "why_it_matters": "But when an application uses a custom protocol, for example for a gaming application or media stream, DDoS protection has limited context on what legitimate requests look like. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: The program is deployed straight onto the Cloudflare global network and it runs at the edge so your application only sees the clean traffic.",
+        "Technical Implementation: It's the first DDoS mitigation service that runs code written by its customers, for their own protocols, on Cloudflare’s network.",
+        "Deployment & Impact: Running your own code on live traffic only works if you can check that code first, so that's where most of our work since the beta has gone."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_41",
+      "category": "CLOUD",
+      "headline": "The path from AI spend to AI value runs through your infrastructure",
+      "summary": "At Microsoft Ignite 2026, Satya Nadella put a finance question at the center of the AI conversation. As AI scales, he said, “every organization needs a clear line between what it spends and the value AI creates.” Drawing that line is getting harder as AI costs rise and fall with agent usage, shifting models, and the growing sophistication of AI applications.",
+      "why_it_matters": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage that investment—from Agent 365 Business Analytics, now in Frontier preview, to model routing in Microsoft Foundry. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: As AI scales, he said, “every organization needs a clear line between what it spends and the value AI creates.” Drawing that line is getting harder as AI costs rise and fall with agent usage, shifting models, and the growing sophistication of AI applications.",
+        "Technical Implementation: At Ignite, Microsoft introduced capabilities across the stack to help organizations manage that investment—from Agent 365 Business Analytics, now in Frontier preview, to model routing in Microsoft Foundry.",
+        "Deployment & Impact: For teams building and running agents and AI applications on Azure, managing costs also means making the most of the compute, storage, networking, and GPUs those applications rely on."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Microsoft Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_42",
+      "category": "CLOUD",
+      "headline": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "summary": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next. For years, Azure Storage has been the file system of Azure, the world’s computer.",
+      "why_it_matters": "Now, as AI agents and inference workloads take off, it is also becoming the memory for AI. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next.",
+        "Technical Implementation: For years, Azure Storage has been the file system of Azure, the world’s computer.",
+        "Deployment & Impact: Agents are stateless, so storage holds the context, state, and knowledge that models and agents rely on to reason and act."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Microsoft Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_43",
+      "category": "TECHNOLOGY RESEARCH",
+      "headline": "How far can we push computing?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
+      "why_it_matters": "On the evening of December 29, 1959, at an American Physical Society meeting at Caltech, the physicist Richard Feynman gave a lecture called “There’s Plenty of Room at the Bottom,” on how we might manipulate and control things on an extremely small scale. This marks a notable development for engineering teams working in technology research.",
+      "key_points": [
+        "Problem & Context: On the evening of December 29, 1959, at an American Physical Society meeting at Caltech, the physicist Richard Feynman gave a lecture called “There’s Plenty of Room at the Bottom,” on how we might manipulate and control things on an extremely small scale.",
+        "Technical Implementation: Biology already did versions of this (a living cell keeps its instructions in a wisp of DNA), so all of this was plainly permitted by the laws of physics.",
+        "Deployment & Impact: We simply had not built the tools yet."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review Computing",
+          "url": "https://www.technologyreview.com/2026/10/19/1145904/tr-explains-how-far-can-we-push-computing/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_44",
+      "category": "TECHNOLOGY RESEARCH",
+      "headline": "Understanding the thermal ceiling in portable power",
+      "summary": "SKIP TO CONTENT Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue SPONSORED COMPUTING Understanding the thermal ceiling in portable power Wireless charging performance is limited less by power delivery than by the physics of heat, and solving it requires rethinking the hardware. By Shuo Yang archive page September 9, 2026 Provided byAnker Plug a phone into a modern charger and the first 10 minutes are impressive.",
+      "why_it_matters": "It’s the connected device protecting itself. This marks a notable development for engineering teams working in technology research.",
+      "key_points": [
+        "Problem & Context: SKIP TO CONTENT Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue SPONSORED COMPUTING Understanding the thermal ceiling in portable power Wireless charging performance is limited less by power delivery than by the physics of heat, and solving it requires rethinking the hardware.",
+        "Technical Implementation: As temperature rises during charging, a smartphone's battery management system reduces the current it will accept, because heat accelerates the chemical degradation that permanently reduces battery capacity.",
+        "Deployment & Impact: For anyone building products in the portable power category, this creates an uncomfortable gap between specification and experience."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review Computing",
+          "url": "https://www.technologyreview.com/2026/09/09/1143279/understanding-the-thermal-ceiling-in-portable-power/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_45",
+      "category": "TECHNOLOGY RESEARCH",
+      "headline": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning.",
+      "why_it_matters": "However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. This marks a notable development for engineering teams working in technology research.",
+      "key_points": [
+        "Problem & Context: arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.",
+        "Technical Implementation: Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning.",
+        "Deployment & Impact: However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "arXiv CS AI",
+          "url": "https://arxiv.org/abs/2612.19048"
+        }
+      ]
+    },
+    {
+      "id": "story_live_46",
+      "category": "TECHNOLOGY RESEARCH",
+      "headline": "The Last Mile of Model Safety: Targeted Model Repair",
+      "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved.",
+      "why_it_matters": "We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. This marks a notable development for engineering teams working in technology research.",
+      "key_points": [
+        "Problem & Context: arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement.",
+        "Technical Implementation: We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact.",
+        "Deployment & Impact: We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "arXiv CS AI",
+          "url": "https://arxiv.org/abs/2612.19057"
+        }
+      ]
+    },
+    {
+      "id": "story_live_47",
+      "category": "TECHNOLOGY AROUND THE WORLD",
+      "headline": "Apple’s iPhone makers are fighting over talent in India",
+      "summary": "political and economic pressure to reduce its dependence on China, Apple has rapidly expanded iPhone manufacturing in India. The push has set off a battle for workers.",
+      "why_it_matters": "Significantly impacts technology around the world workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: political and economic pressure to reduce its dependence on China, Apple has rapidly expanded iPhone manufacturing in India.",
+        "Technical Implementation: The push has set off a battle for workers.",
+        "Deployment & Impact: Published by Rest of World with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Rest of World",
+          "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+        }
+      ]
+    },
+    {
+      "id": "story_live_48",
+      "category": "TECHNOLOGY AROUND THE WORLD",
+      "headline": "The case against a zero-sum AI race",
+      "summary": "Skip to content Reporting Global Tech Stories GlobalInnovationThe case against a zero-sum AI race Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Ideas The case against a zero-sum AI race A winner-take-all AI contest between the U.S. and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.",
+      "why_it_matters": "Koo and Ben Waber Wesley W. This marks a notable development for engineering teams working in technology around the world.",
+      "key_points": [
+        "Problem & Context: and China can slow global adoption, hamper open model innovation, and make the technology less safe for everyone.",
+        "Technical Implementation: Others warned that his comeback is “not necessarily a win for the U.S.,” given the lingering questions about chip smuggling and national security – concerns that were echoed by senators during his testimony before Congress.",
+        "Deployment & Impact: to prepare for military strikes on Chinese data centers: the belief that AI is a zero-sum, winner-take-all race toward permanent supremacy."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Rest of World",
+          "url": "https://restofworld.org/2026/us-china-ai-race-safety/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+        }
+      ]
+    },
+    {
+      "id": "story_live_49",
+      "category": "STARTUPS",
+      "headline": "Researcher releases iOS zero-day after no response from Apple",
+      "summary": "Trending discussion on Hacker News with score of 292 points and 83 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding researcher releases ios zero-day after no response from apple.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/lostfnm/hotd0g"
+        }
+      ]
+    },
+    {
+      "id": "story_live_50",
+      "category": "STARTUPS",
+      "headline": "Principles of Loop Engineering",
+      "summary": "Trending discussion on Hacker News with score of 355 points and 226 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding principles of loop engineering.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://jonathannen.com/principles-of-loop-engineering/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_51",
+      "category": "STARTUPS",
+      "headline": "Amazon is stealing your voice",
+      "summary": "Trending discussion on Hacker News with score of 26 points and 5 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding amazon is stealing your voice.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_52",
+      "category": "DEVELOPERS",
+      "headline": "Nobody Talks About the Boring Parts of Being a Developer",
+      "summary": "We talk a lot about the exciting parts of software development. Building applications, solving.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Building applications, solving.",
+        "Technical Implementation: Building applications, solving.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3"
+        }
+      ]
+    },
+    {
+      "id": "story_live_53",
+      "category": "DEVELOPERS",
+      "headline": "Top 7 Featured DEV Posts of the Week",
+      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: DEV Community focuses on solving key constraints regarding top 7 featured dev posts of the week.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"
+        }
+      ]
+    },
+    {
+      "id": "story_live_54",
+      "category": "DEVELOPERS",
+      "headline": "📚 Year-End Book Exchange: Share the Books You Love!",
+      "summary": "TL;DR With the year coming to an end, let's exchange some book recommendations ❤️ What's ONE book.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: DEV Community focuses on solving key constraints regarding 📚 year-end book exchange: share the books you love!.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-15T22:24:09.940896+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d"
+        }
+      ]
+    }
+  ]
+}
