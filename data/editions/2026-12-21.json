@@ -1,0 +1,1009 @@
+{
+  "id": "edition_2026_12_21",
+  "date": "2026-12-21",
+  "title": "Tech Daily",
+  "hot_topic": "SYSTEMS & AI ACCELERATION",
+  "hot_topic_description": "Major cloud providers and open-source consortia announce architectural shifts toward dedicated silicon and low-latency inference pipelines.",
+  "biggest_story": {
+    "id": "story_live_1",
+    "category": "AI & MACHINE LEARNING",
+    "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Technology AI Google’s 2026 year in review: Research breakthroughs for the agentic era Dec 18, 2026 11 min read This year, advances at the frontier transformed how people work, create, and solve problems. James Manyika SVP, Research, Labs, Technology & Society, Google & Alphabet Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Demis Hassabis Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet Share Read AI-generated summary The pace of progress in AI this year was astounding.",
+    "why_it_matters": "Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. This marks a notable development for engineering teams working in ai & machine learning.",
+    "key_points": [
+      "Problem & Context: The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented.",
+      "Technical Implementation: To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress.",
+      "Deployment & Impact: We put this approach into practice by developing new safety and security safeguards, tools and techniques, helping to convene much-needed conversations around frontier developments, and sharing what we learn as we go."
+    ],
+    "published_at": "2026-12-21T07:55:25.429905+05:30",
+    "importance": 9,
+    "sources": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "story_live_2",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Technology Health Introducing EmbeddingGemma for Biomedicine Dec 17, 2026 5 min read EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications.",
+      "why_it_matters": "Pranav Palleti Research Product Manager, Google DeepMind Shanfeng Zhang Engineering Manager, Google DeepMind Share Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. This marks a notable development for engineering teams working in ai & machine learning.",
+      "key_points": [
+        "Problem & Context: Skip to main content Innovation & AI Products & platforms Company news Feed Newsletter Home Innovation & AI Technology Health Introducing EmbeddingGemma for Biomedicine Dec 17, 2026 5 min read EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers.",
+        "Technical Implementation: It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications.",
+        "Deployment & Impact: Pranav Palleti Research Product Manager, Google DeepMind Shanfeng Zhang Engineering Manager, Google DeepMind Share Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_3",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
+        "Deployment & Impact: Published by OpenAI News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "story_live_4",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: OpenAI News focuses on solving key constraints regarding how we built intelligent ui in chatgpt.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
+        "Deployment & Impact: Published by OpenAI News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        }
+      ]
+    },
+    {
+      "id": "story_live_5",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hugging Face Blog focuses on solving key constraints regarding arabic asr with nvidia nemotron 3.5 transcribe: why the prompt language matters.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
+        "Deployment & Impact: Published by Hugging Face Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+        }
+      ]
+    },
+    {
+      "id": "story_live_6",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level.",
+      "why_it_matters": "Significantly impacts ai & machine learning workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hugging Face Blog focuses on solving key constraints regarding the finest qwen4 harness adapters: a single lora adapter for efficient agentic coding at every reasoning level.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Ai & Machine Learning.",
+        "Deployment & Impact: Published by Hugging Face Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+        }
+      ]
+    },
+    {
+      "id": "story_live_7",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "why_it_matters": "At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. This marks a notable development for engineering teams working in ai & machine learning.",
+      "key_points": [
+        "Problem & Context: Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger.",
+        "Technical Implementation: But this approach, called scaling, is now under pressure because new data is scarce and chips are getting astronomically expensive.",
+        "Deployment & Impact: The models have already been trained on most of the good-quality data available, and companies are now hunting for new sources, including synthetic data that is itself generated by AI."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_8",
+      "category": "AI & MACHINE LEARNING",
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+      "why_it_matters": "That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. This marks a notable development for engineering teams working in ai & machine learning.",
+      "key_points": [
+        "Problem & Context: That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history.",
+        "Technical Implementation: Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online.",
+        "Deployment & Impact: “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_9",
+      "category": "DEVELOPERS",
+      "headline": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Skip to content /Blog Changelog Docs Customer stories Try GitHub Copilot appSee what's new Open menuClose menu AI & ML AI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry. Generative AI Learn how to build with generative AI.",
+      "why_it_matters": "GitHub Copilot Change how you work with GitHub Copilot. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Skip to content /Blog Changelog Docs Customer stories Try GitHub Copilot appSee what's new Open menuClose menu AI & ML AI & ML Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.",
+        "Technical Implementation: Generative AI Learn how to build with generative AI.",
+        "Deployment & Impact: How AI code generation works Explore the capabilities and benefits of AI code generation and how it can improve your developer experience."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "GitHub Blog",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_10",
+      "category": "DEVELOPERS",
+      "headline": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new AI & ML Developer skills Engineering Enterprise software News & insights Open Source Security HomeAI & ML How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. Cami Williams (@camiwilliams) December 17, 2026 | 9 minutes Share: GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.",
+      "why_it_matters": "If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Skip to content / Blog Changelog Docs Customer stories Try GitHub Copilot app See what's new AI & ML Developer skills Engineering Enterprise software News & insights Open Source Security HomeAI & ML How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+        "Technical Implementation: Cami Williams (@camiwilliams) December 17, 2026 | 9 minutes Share: GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.",
+        "Deployment & Impact: If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_11",
+      "category": "DEVELOPERS",
+      "headline": "Prompts aren't guardrails: securing AI agents at the API layer",
+      "summary": "Prompts aren't guardrails: securing AI agents at the API layer.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Prompts aren't guardrails: securing AI agents at the API layer.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Stack Overflow Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Stack Overflow Blog",
+          "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_12",
+      "category": "DEVELOPERS",
+      "headline": "Understanding evals, Part 1: Machine learning evaluation",
+      "summary": "Understanding evals, Part 1: Machine learning evaluation.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Stack Overflow Blog focuses on solving key constraints regarding understanding evals, part 1: machine learning evaluation.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Stack Overflow Blog with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Stack Overflow Blog",
+          "url": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_13",
+      "category": "DEVELOPERS",
+      "headline": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "summary": "The Go Blog Go, 256-bit ECC, and Post-Quantum Cryptography Filippo Valsorda (Geomys) and Neal Patel (Google) 17 December 2026 On December 2, 2026, the U.S. National Security Agency issued an advisory urging an immediate transition to post-quantum cryptography following recent cryptographic discoveries disclosed by frontier AI companies.",
+      "why_it_matters": "The Go project has been working on enabling the transition to post-quantum cryptography for years, and we are in a good position to protect Go users. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: National Security Agency issued an advisory urging an immediate transition to post-quantum cryptography following recent cryptographic discoveries disclosed by frontier AI companies.",
+        "Technical Implementation: The Go project has been working on enabling the transition to post-quantum cryptography for years, and we are in a good position to protect Go users.",
+        "Deployment & Impact: We encourage Go users to remain ready to update Go programs to the latest toolchains as they are released over the coming months."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Go Blog",
+          "url": "https://go.dev/blog/go-256ecc-pqc"
+        }
+      ]
+    },
+    {
+      "id": "story_live_14",
+      "category": "DEVELOPERS",
+      "headline": "Go Contributions in the LLM Era",
+      "summary": "The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly.",
+      "why_it_matters": "Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code.",
+        "Technical Implementation: Over the course of this year, these systems have continued to improve significantly.",
+        "Deployment & Impact: Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Go Blog",
+          "url": "https://go.dev/blog/llm-era"
+        }
+      ]
+    },
+    {
+      "id": "story_live_15",
+      "category": "DEVELOPERS",
+      "headline": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era.",
+      "why_it_matters": "Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Ars Technica focuses on solving key constraints regarding what drove 2026’s extraordinary heat and storms? el niño is only part of the answer.",
+        "Technical Implementation: For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2° Celsius (3.6° Fahrenheit) warmer than in the preindustrial era.",
+        "Deployment & Impact: Two degrees might seem small, but rising temperatures have consequences that are becoming increasingly evident in everyday life."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_16",
+      "category": "DEVELOPERS",
+      "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "summary": "Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure.",
+      "why_it_matters": "But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a third film adapting Dune: Messiah. This marks a notable development for engineering teams working in developers.",
+      "key_points": [
+        "Problem & Context: Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale.",
+        "Technical Implementation: And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure.",
+        "Deployment & Impact: But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a third film adapting Dune: Messiah."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_17",
+      "category": "DEVELOPERS",
+      "headline": "We have protobuf at home",
+      "summary": "We have protobuf at home announced by Lobste.rs.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Lobste.rs focuses on solving key constraints regarding we have protobuf at home.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Lobste.rs with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Lobste.rs",
+          "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_18",
+      "category": "DEVELOPERS",
+      "headline": "Adobe Must Die",
+      "summary": "Adobe Must Die announced by Lobste.rs.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Lobste.rs focuses on solving key constraints regarding adobe must die.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by Lobste.rs with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Lobste.rs",
+          "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w"
+        }
+      ]
+    },
+    {
+      "id": "story_live_19",
+      "category": "BIG TECH",
+      "headline": "A Framework for Anonymizing Unstructured Data",
+      "summary": "Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 16, 2026 TO SECURITY & PRIVACY, AI RESEARCH A Framework for Anonymizing Unstructured Data By Paul Rotilie, Sergey Volnov Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low.",
+      "why_it_matters": "This blog post outlines our motivation for building these techniques, how they work, and how we intend to continuously improve them. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 16, 2026 TO SECURITY & PRIVACY, AI RESEARCH A Framework for Anonymizing Unstructured Data By Paul Rotilie, Sergey Volnov Anonymization of unstructured data is a hard problem for the industry to solve.",
+        "Technical Implementation: At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low.",
+        "Deployment & Impact: This blog post outlines our motivation for building these techniques, how they work, and how we intend to continuously improve them."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Meta Engineering",
+          "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_20",
+      "category": "BIG TECH",
+      "headline": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "summary": "Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 14, 2026 TO SECURITY & PRIVACY, AI RESEARCH, ML APPLICATIONS Exploring AI-Assisted Privacy Vulnerability Discovery By Collin Greene, Zach Miller Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+      "why_it_matters": "By bringing the AI-assisted techniques proven in security vulnerability discovery to privacy, and pairing them with the judgment of engineers and subject matter experts, we can identify potential privacy risks even earlier in our product development lifecycle. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: Skip to content Search this site Open Source Platforms Infrastructure Systems Physical Infrastructure Video Engineering & AR/VR Artificial Intelligence Watch Videos POSTED ON DECEMBER 14, 2026 TO SECURITY & PRIVACY, AI RESEARCH, ML APPLICATIONS Exploring AI-Assisted Privacy Vulnerability Discovery By Collin Greene, Zach Miller Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against.",
+        "Technical Implementation: We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+        "Deployment & Impact: By bringing the AI-assisted techniques proven in security vulnerability discovery to privacy, and pairing them with the judgment of engineers and subject matter experts, we can identify potential privacy risks even earlier in our product development lifecycle."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Meta Engineering",
+          "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_21",
+      "category": "BIG TECH",
+      "headline": "Generative Recommendation at Netflix with Semantic IDs",
+      "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history.",
+      "why_it_matters": "For a recommender, that makes finding the right audience harder. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: At Netflix, we are exploring how a large language model (LLM) can recommend titles and answer questions about them.",
+        "Technical Implementation: Semantic IDs (SIDs) connect the model’s understanding of content to specific catalog entries, including titles without viewing history.",
+        "Deployment & Impact: In our offline experiments across diverse global users, autoregressive SID prediction (i.e., generating one SID token at a time) offered better recommendation quality and lower training cost."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Netflix Tech Blog",
+          "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
+        }
+      ]
+    },
+    {
+      "id": "story_live_22",
+      "category": "BIG TECH",
+      "headline": "Isolating, observing and controlling AI agents",
+      "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers.",
+      "why_it_matters": "When agents act on a developer’s behalf, they inherit that trust without the judgment the developer would bring. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: To make the problem more interesting, we let developers choose agentic harnesses and models based on their needs, rather than corporate mandates.",
+        "Technical Implementation: It would not be sufficient to integrate whatever security mechanisms we come up with into a single harness; it had to be repeated for every framework our internal audience chose to use.",
+        "Deployment & Impact: When agents act on a developer’s behalf, they inherit that trust without the judgment the developer would bring."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Netflix Tech Blog",
+          "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+        }
+      ]
+    },
+    {
+      "id": "story_live_23",
+      "category": "BIG TECH",
+      "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.",
+      "why_it_matters": "What happened next? A team of AI agents tha … Read the full story at The Verge. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task.",
+        "Technical Implementation: OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.",
+        "Deployment & Impact: What happened next? A team of AI agents tha … Read the full story at The Verge."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Verge Tech",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        }
+      ]
+    },
+    {
+      "id": "story_live_24",
+      "category": "BIG TECH",
+      "headline": "The Verge’s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them.",
+      "why_it_matters": "That doesn't mean you have to do it all on your own, though. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: The Verge Tech focuses on solving key constraints regarding the verge’s 2026 holiday gift guide.",
+        "Technical Implementation: It's an expression of love, a way to show someone how well you really know them.",
+        "Deployment & Impact: That doesn't mean you have to do it all on your own, though."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Verge Tech",
+          "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+        }
+      ]
+    },
+    {
+      "id": "story_live_25",
+      "category": "BIG TECH",
+      "headline": "XGIMI built a laser engraver with a projector inside",
+      "summary": "A company that makes home theater projectors is trying its hand at MOPA and diode lasers. XGIMI is an expert at crafting light sources and says it will expand from projecting home entertainment to projecting creativity.",
+      "why_it_matters": "The company had noticed customers were using its projectors to help with image positioning and would use pencils to trace images onto project surfaces before setting out to cut or engrave them. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: The galvo laser will feature a roomy 305 x 305 mm work area inside a large safety enclosure, making this a Class 1 laser that doesn’t require additional safety goggles.",
+        "Technical Implementation: XGIMI is an expert at crafting light sources and says it will expand from projecting home entertainment to projecting creativity.",
+        "Deployment & Impact: The company had noticed customers were using its projectors to help with image positioning and would use pencils to trace images onto project surfaces before setting out to cut or engrave them."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027"
+        }
+      ]
+    },
+    {
+      "id": "story_live_26",
+      "category": "BIG TECH",
+      "headline": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000",
+      "summary": "I first ran into the Axiloop at Formnext 2026 where it was one of many new tool changers hitting the market this year. Its eight tool heads combined with a fully enclosed 300 x 300 x 300 mm build volume and a Kickstarter launch price of $1,499 make the Axiloop MC8 Pro a tantalizing bargain.",
+      "why_it_matters": "Tom’s Hardware was invited to check out the Axiloop MC8, but was unexpectedly shipped a very early “alpha” dev unit. This marks a notable development for engineering teams working in big tech.",
+      "key_points": [
+        "Problem & Context: I first ran into the Axiloop at Formnext 2026 where it was one of many new tool changers hitting the market this year.",
+        "Technical Implementation: Its eight tool heads combined with a fully enclosed 300 x 300 x 300 mm build volume and a Kickstarter launch price of $1,499 make the Axiloop MC8 Pro a tantalizing bargain.",
+        "Deployment & Impact: I’m also told the motors will be swapped out for improved parts, a larger touch screen is on order, and AI monitoring will be switched on once the system comes online."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000"
+        }
+      ]
+    },
+    {
+      "id": "story_live_27",
+      "category": "STARTUPS",
+      "headline": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "summary": "Skip to content TechCrunch Desktop Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture More from TechCrunch Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us IMAGE CREDITS: KIMBERLY WHITE/GETTY IMAGES FOR TECHCRUNCH STARTUPS TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt TechCrunch Events 11:29 AM PST · December 18, 2026 You don’t have to wait to unwrap a full year of TechCrunch events ahead of the new year. In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "why_it_matters": "We’re kicking off 2027 at the home of Google’s Moonshots Factory, and soon after that we’re heading back to Boston for TechCrunch Founder Summit in July. This marks a notable development for engineering teams working in startups.",
+      "key_points": [
+        "Problem & Context: Skip to content TechCrunch Desktop Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture More from TechCrunch Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us IMAGE CREDITS: KIMBERLY WHITE/GETTY IMAGES FOR TECHCRUNCH STARTUPS TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt TechCrunch Events 11:29 AM PST · December 18, 2026 You don’t have to wait to unwrap a full year of TechCrunch events ahead of the new year.",
+        "Technical Implementation: In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+        "Deployment & Impact: We’re kicking off 2027 at the home of Google’s Moonshots Factory, and soon after that we’re heading back to Boston for TechCrunch Founder Summit in July."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "TechCrunch Startups",
+          "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_28",
+      "category": "STARTUPS",
+      "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Skip to content TechCrunch Desktop Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture More from TechCrunch Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us IMAGE CREDITS: AKINBOSTANCI / GETTY IMAGES AI India’s deep tech ambitions collide with its VCs’ risk appetite Jagmeet Singh 5:02 PM PST · December 17, 2026 Even as India pours billions of dollars into building a homegrown deep tech ecosystem, Silicon Valley retains an edge thanks to its established network of investors with the expertise and appetite to fund complex technologies. That disparity is now shaping the future of Copperhead, a startup founded in Bengaluru to develop AI tools for designing circuit boards.",
+      "why_it_matters": "Its founder, Animesh Chouhan, has begun the process of incorporating the five-month-old startup in the U.S. This marks a notable development for engineering teams working in startups.",
+      "key_points": [
+        "Problem & Context: Skip to content TechCrunch Desktop Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newsletters Site Search Toggle Mega Menu Toggle Topics Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture More from TechCrunch Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us IMAGE CREDITS: AKINBOSTANCI / GETTY IMAGES AI India’s deep tech ambitions collide with its VCs’ risk appetite Jagmeet Singh 5:02 PM PST · December 17, 2026 Even as India pours billions of dollars into building a homegrown deep tech ecosystem, Silicon Valley retains an edge thanks to its established network of investors with the expertise and appetite to fund complex technologies.",
+        "Technical Implementation: That disparity is now shaping the future of Copperhead, a startup founded in Bengaluru to develop AI tools for designing circuit boards.",
+        "Deployment & Impact: and plans to relocate some of its engineering team and house its intellectual property there after struggling to raise capital from venture firms in India, he told TechCrunch."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "TechCrunch Startups",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_29",
+      "category": "CYBERSECURITY",
+      "headline": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "summary": "Advertisement Skip to content HOMEABOUT THE AUTHOR ADVERTISING/SPEAKING AI Attack Tools are Making Margin Calls on Tech Debt December 15, 2026 34 Comments The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+      "why_it_matters": "Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. This marks a notable development for engineering teams working in cybersecurity.",
+      "key_points": [
+        "Problem & Context: Advertisement Skip to content HOMEABOUT THE AUTHOR ADVERTISING/SPEAKING AI Attack Tools are Making Margin Calls on Tech Debt December 15, 2026 34 Comments The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S.",
+        "Technical Implementation: Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+        "Deployment & Impact: The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX, an AI-based autonomous penetration testing tool first released on GitHub in July 2026."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_30",
+      "category": "CYBERSECURITY",
+      "headline": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "summary": "Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model December 11, 2026 9 Comments Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K.",
+      "why_it_matters": "sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned. This marks a notable development for engineering teams working in cybersecurity.",
+      "key_points": [
+        "Problem & Context: Advertisement Advertisement Skip to content Home About the Author Advertising/Speaking Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model December 11, 2026 9 Comments Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.",
+        "Technical Implementation: sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.",
+        "Deployment & Impact: sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_31",
+      "category": "CYBERSECURITY",
+      "headline": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.",
+      "why_it_matters": "A kernel fix has been available since October. This marks a notable development for engineering teams working in cybersecurity.",
+      "key_points": [
+        "Problem & Context: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.",
+        "Technical Implementation: The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.",
+        "Deployment & Impact: A kernel fix has been available since October."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+        }
+      ]
+    },
+    {
+      "id": "story_live_32",
+      "category": "CYBERSECURITY",
+      "headline": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.",
+      "why_it_matters": "The company has described Interests as. This marks a notable development for engineering teams working in cybersecurity.",
+      "key_points": [
+        "Problem & Context: Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.",
+        "Technical Implementation: \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.",
+        "Deployment & Impact: The company has described Interests as."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+        }
+      ]
+    },
+    {
+      "id": "story_live_33",
+      "category": "CYBERSECURITY",
+      "headline": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+      "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Cybersecurity.",
+        "Deployment & Impact: Published by BleepingComputer with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_34",
+      "category": "CYBERSECURITY",
+      "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+      "why_it_matters": "Significantly impacts cybersecurity workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+        "Technical Implementation: The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+        "Deployment & Impact: Published by BleepingComputer with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_35",
+      "category": "CLOUD",
+      "headline": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "summary": "Skip to Main Content AWS sites English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Sign in to console Create account AWS Blogs Home Blogs Editions AWS News Blog AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent by Daniel Abib on 14 DEC 2026 in Launch Permalink Comments Share Today, AWS Ops Agent for FinOps is now available as AWS Ops Agent for FinOps, part of the AWS Ops Agent family. AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions, recommends cost optimizations, and runs recurring cost reports for FinOps and finance teams.",
+      "why_it_matters": "Since the preview launch in June, users have created more than 15,000 agent spaces and run hundreds of thousands of automated tasks to help their teams scale. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: Skip to Main Content AWS sites English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Sign in to console Create account AWS Blogs Home Blogs Editions AWS News Blog AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent by Daniel Abib on 14 DEC 2026 in Launch Permalink Comments Share Today, AWS Ops Agent for FinOps is now available as AWS Ops Agent for FinOps, part of the AWS Ops Agent family.",
+        "Technical Implementation: Since the preview launch in June, users have created more than 15,000 agent spaces and run hundreds of thousands of automated tasks to help their teams scale.",
+        "Deployment & Impact: With this update, you can set up one agent for your whole organization in AWS Organizations, ask questions in natural language about your resource-level cost and usage data in AWS Billing and Cost Management Data Hub, and connect the agent to AWS Ops Agent so engineers can check costs without switching tools."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "AWS News Blog",
+          "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_36",
+      "category": "CLOUD",
+      "headline": "AWS helps agents do more with your data",
+      "summary": "Skip to Main Content AWS sites English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Sign in to console Create account Feedback AWS Blogs Home Blogs Editions AWS News Blog AWS helps agents do more with your data by Matt Wood on 02 DEC 2026 in Amazon Athena, Amazon Aurora, Amazon EMR, Amazon Redshift, Amazon S3 Tables, AWS re:Invent Permalink Comments Share New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works. The ones that deliver results in production rely on the right data and on infrastructure that can keep up with them.",
+      "why_it_matters": "But most of the systems where that data lives were designed for people. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: Skip to Main Content AWS sites English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Sign in to console Create account Feedback AWS Blogs Home Blogs Editions AWS News Blog AWS helps agents do more with your data by Matt Wood on 02 DEC 2026 in Amazon Athena, Amazon Aurora, Amazon EMR, Amazon Redshift, Amazon S3 Tables, AWS re:Invent Permalink Comments Share New AWS innovations in databases, analytics, and business context help agents build and run applications at machine speed, query data quickly and economically, and understand how your business works.",
+        "Technical Implementation: The ones that deliver results in production rely on the right data and on infrastructure that can keep up with them.",
+        "Deployment & Impact: But most of the systems where that data lives were designed for people."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "AWS News Blog",
+          "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_37",
+      "category": "CLOUD",
+      "headline": "Observing BGP during an RPKI outage",
+      "summary": "This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre). On November 18, 2026, something went wrong with the renewal of the RIPE Network Coordination Centre (NCC)’s Resource Public Key Infrastructure (RPKI) trust anchor (TA) certificate.",
+      "why_it_matters": "RIPE NCC is the Regional Internet Registry (RIR) for Europe, the Middle East, and parts of Central Asia. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: This article, co-authored by Cloudflare Senior Principal Network Engineer Bryton Herdes and Ties de Kock of RIPE NCC, was originally published on the website of RIPE Labs, a publication and experimentation platform created by the RIPE NCC (Réseaux IP Européens Network Coordination Centre).",
+        "Technical Implementation: Although we tend to think of RPKI in terms of routing security , the incident highlighted just how important it has become to the stability of Internet routing too.",
+        "Deployment & Impact: $ openssl x509 -in ripe-ncc-ta.cer -noout -text Certificate: Data: Version: 3 (0x2) Serial Number: 301 (0x12d) Signature Algorithm: sha256WithRSAEncryption Issuer: CN=ripe-ncc-ta Validity Not Before: Nov 18 14:25:43 2026 GMT Not After : Feb 18 14:25:43 2027 GMT Subject: CN=ripe-ncc-ta This means that it was visible to relying parties for up to 15 minutes before it was valid."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_38",
+      "category": "CLOUD",
+      "headline": "A year in milliseconds: 2026 Radar Year in Review",
+      "summary": "A lot can happen in a year, particularly when measured in milliseconds. At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed.",
+      "why_it_matters": "The answer is never quite simple. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: At Internet scale, change is constant and fast, which is why every December, Cloudflare Radar takes a moment to step back and ask what changed.",
+        "Technical Implementation: The full 2026 Cloudflare Radar Year in Review has the interactive charts, the country-level breakdowns, and the methodology behind each number.",
+        "Deployment & Impact: The year at a glance During the FIFA World Cup final, 4% of the world's human traffic moved above ordinary-day levels across the tournament’s 48 participating countries."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_39",
+      "category": "CLOUD",
+      "headline": "Strengthening security through modernization",
+      "summary": "AI continues to accelerate the discovery and exploitation of vulnerabilities, while emerging cryptographic risks are shortening the timeline for every business to prepare for new security standards. As Mark Russinovich shared in his recent blog , Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.",
+      "why_it_matters": "While we continue to advance PQC readiness, one of the most important steps we can all take today is to address the outdated code, data, and infrastructure that represent significant vulnerabilities for nearly every business. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: AI continues to accelerate the discovery and exploitation of vulnerabilities, while emerging cryptographic risks are shortening the timeline for every business to prepare for new security standards.",
+        "Technical Implementation: While we continue to advance PQC readiness, one of the most important steps we can all take today is to address the outdated code, data, and infrastructure that represent significant vulnerabilities for nearly every business.",
+        "Deployment & Impact: In fact, the most exposed systems are often the same ones that run critical parts of your business."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Microsoft Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_40",
+      "category": "CLOUD",
+      "headline": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "summary": "The first large AI models were measured in a few billion parameters. Today’s frontier models reach hundreds of billions, and the next generation is heading toward trillions.",
+      "why_it_matters": "Some of these models can take in entire databases as input and reason across tens of thousands of tokens before responding, which supports deeper analysis. This marks a notable development for engineering teams working in cloud.",
+      "key_points": [
+        "Problem & Context: The first large AI models were measured in a few billion parameters.",
+        "Technical Implementation: Today’s frontier models reach hundreds of billions, and the next generation is heading toward trillions.",
+        "Deployment & Impact: Some of these models can take in entire databases as input and reason across tens of thousands of tokens before responding, which supports deeper analysis."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Microsoft Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_41",
+      "category": "TECHNOLOGY RESEARCH",
+      "headline": "How far can we push computing?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
+      "why_it_matters": "On the evening of December 29, 1959, at an American Physical Society meeting at Caltech, the physicist Richard Feynman gave a lecture called “There’s Plenty of Room at the Bottom,” on how we might manipulate and control things on an extremely small scale. This marks a notable development for engineering teams working in technology research.",
+      "key_points": [
+        "Problem & Context: On the evening of December 29, 1959, at an American Physical Society meeting at Caltech, the physicist Richard Feynman gave a lecture called “There’s Plenty of Room at the Bottom,” on how we might manipulate and control things on an extremely small scale.",
+        "Technical Implementation: Biology already did versions of this (a living cell keeps its instructions in a wisp of DNA), so all of this was plainly permitted by the laws of physics.",
+        "Deployment & Impact: We simply had not built the tools yet."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review Computing",
+          "url": "https://www.technologyreview.com/2026/10/19/1145904/tr-explains-how-far-can-we-push-computing/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_42",
+      "category": "TECHNOLOGY RESEARCH",
+      "headline": "Understanding the thermal ceiling in portable power",
+      "summary": "SKIP TO CONTENT Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue SPONSORED COMPUTING Understanding the thermal ceiling in portable power Wireless charging performance is limited less by power delivery than by the physics of heat, and solving it requires rethinking the hardware. By Shuo Yang archive page September 9, 2026 Provided byAnker Plug a phone into a modern charger and the first 10 minutes are impressive.",
+      "why_it_matters": "It’s the connected device protecting itself. This marks a notable development for engineering teams working in technology research.",
+      "key_points": [
+        "Problem & Context: SKIP TO CONTENT Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue Menu MIT Technology Review Sign in SUBSCRIBE & SAVE 25% The Big Story Artificial intelligence Biotech & health Climate & energy 10 Breakthrough Technologies AI Hype Index The Impossible issue SPONSORED COMPUTING Understanding the thermal ceiling in portable power Wireless charging performance is limited less by power delivery than by the physics of heat, and solving it requires rethinking the hardware.",
+        "Technical Implementation: As temperature rises during charging, a smartphone's battery management system reduces the current it will accept, because heat accelerates the chemical degradation that permanently reduces battery capacity.",
+        "Deployment & Impact: For anyone building products in the portable power category, this creates an uncomfortable gap between specification and experience."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "MIT Tech Review Computing",
+          "url": "https://www.technologyreview.com/2026/09/09/1143279/understanding-the-thermal-ceiling-in-portable-power/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_43",
+      "category": "TECHNOLOGY AROUND THE WORLD",
+      "headline": "This is how smaller nations can check the AI superpowers",
+      "summary": "Skip to content Reporting Global Tech Stories GlobalInnovationThis is how smaller nations can check the AI superpowers Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Ideas This is how smaller nations can check the AI superpowers An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S. By Vivian Leung Vivian Leung is director of programs at Singapore AI Safety Hub (SASH).",
+      "why_it_matters": "17 December 2026 Rest of World/iStock Rest of World/iStock By Vivian Leung 17 December 2026 Ideas This is how smaller nations can check the AI superpowers By Vivian Leung > Ideas Arguments, opinions and essays from a global perspective. This marks a notable development for engineering teams working in technology around the world.",
+      "key_points": [
+        "Problem & Context: Skip to content Reporting Global Tech Stories GlobalInnovationThis is how smaller nations can check the AI superpowers Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Ideas This is how smaller nations can check the AI superpowers An independent international organization could help governments in Asia, Africa and Latin America verify the AI systems they buy from U.S.",
+        "Technical Implementation: If one side reports that an incident has been contained, or that a model was not deployed, the other has no way to check.",
+        "Deployment & Impact: No government or international body can independently confirm what AI companies say about their models, such as whether safety testing has happened, or about their data centers, such as how much computing power went into a training run, or whether a facility is training a new model."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Rest of World",
+          "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+        }
+      ]
+    },
+    {
+      "id": "story_live_44",
+      "category": "TECHNOLOGY AROUND THE WORLD",
+      "headline": "Apple’s iPhone makers are fighting over talent in India",
+      "summary": "Skip to content Reporting Global Tech Stories South AsiaInnovationApple’s iPhone makers are fighting over talent in India Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Tech Giants Apple’s iPhone makers are fighting over talent in India The contest for skilled workers reveals the friction involved in shifting manufacturing out of China, and how capital and government incentives alone cannot create precision electronics expertise overnight. Karen Dias/Bloomberg/Getty Images Karen Dias/Bloomberg/Getty Images By Chavi Mehta 14 December 2026 Driven by U.S.",
+      "why_it_matters": "political and economic pressure to reduce its dependence on China, Apple has rapidly expanded iPhone manufacturing in India. This marks a notable development for engineering teams working in technology around the world.",
+      "key_points": [
+        "Problem & Context: Skip to content Reporting Global Tech Stories South AsiaInnovationApple’s iPhone makers are fighting over talent in India Sign In About Latest Newsletter Explore by Beats Tech Giants China Outside China EV Revolution Innovation Regions Africa Asia China Eastern Europe Latin America South Asia Middle East & North Africa Sections Access & Connectivity Creators & Communities E-commerce Labor Money Politics The Platform Economy Learn more About us Team news Contributors Platforms Listen Follow us Dark Mode Tech Giants Apple’s iPhone makers are fighting over talent in India The contest for skilled workers reveals the friction involved in shifting manufacturing out of China, and how capital and government incentives alone cannot create precision electronics expertise overnight.",
+        "Technical Implementation: political and economic pressure to reduce its dependence on China, Apple has rapidly expanded iPhone manufacturing in India.",
+        "Deployment & Impact: At least 40% of current staff and technicians at Tata Electronics were previously employed by Foxconn, Apple’s long-time Taiwanese manufacturing partner operating massive production hubs across China and an expanding network of facilities in India, according to three of those people."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Rest of World",
+          "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds"
+        }
+      ]
+    },
+    {
+      "id": "story_live_45",
+      "category": "STARTUPS",
+      "headline": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "Trending discussion on Hacker News with score of 505 points and 157 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding i got a live feed of everyone's gemini chat titles.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        }
+      ]
+    },
+    {
+      "id": "story_live_46",
+      "category": "STARTUPS",
+      "headline": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "summary": "Trending discussion on Hacker News with score of 53 points and 14 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding japan's smartphone act at one year: app fees fall, 4% switched browser or search.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+        }
+      ]
+    },
+    {
+      "id": "story_live_47",
+      "category": "STARTUPS",
+      "headline": "Goodbye, Anthropic",
+      "summary": "Trending discussion on Hacker News with score of 74 points and 30 developer comments.",
+      "why_it_matters": "Significantly impacts startups workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: Hacker News focuses on solving key constraints regarding goodbye, anthropic.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Startups.",
+        "Deployment & Impact: Published by Hacker News with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://verne.sh/goodbye-anthropic/"
+        }
+      ]
+    },
+    {
+      "id": "story_live_48",
+      "category": "DEVELOPERS",
+      "headline": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
+      "summary": "TL;DR DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: DEV Community focuses on solving key constraints regarding 🐾 dev pet corner #11: show us your pets!.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5"
+        }
+      ]
+    },
+    {
+      "id": "story_live_49",
+      "category": "DEVELOPERS",
+      "headline": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf"
+        }
+      ]
+    },
+    {
+      "id": "story_live_50",
+      "category": "DEVELOPERS",
+      "headline": "5 tools that helped me stop reaching for my phone between builds",
+      "summary": "You hit run, the build takes 40 seconds, and your hand is already on your phone.",
+      "why_it_matters": "Significantly impacts developers workflows, altering how developers deploy and maintain scalable software architectures.",
+      "key_points": [
+        "Problem & Context: You hit run, the build takes 40 seconds, and your hand is already on your phone.",
+        "Technical Implementation: Integrates specialized engineering patterns released for Developers.",
+        "Deployment & Impact: Published by DEV Community with documentation and production rollout details."
+      ],
+      "published_at": "2026-12-21T07:55:25.429905+05:30",
+      "importance": 7,
+      "sources": [
+        {
+          "name": "DEV Community",
+          "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal"
+        }
+      ]
+    }
+  ]
+}
